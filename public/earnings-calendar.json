@@ -2000,16 +2000,6 @@
     "source": "finnhub"
   },
   {
-    "symbol": "WILC",
-    "date": "2026-11-25",
-    "hour": "",
-    "epsEstimate": null,
-    "epsActual": null,
-    "revenueEstimate": null,
-    "revenueActual": null,
-    "source": "finnhub"
-  },
-  {
     "symbol": "YGMZ",
     "date": "2026-11-25",
     "hour": "",
@@ -2187,6 +2177,16 @@
     "epsActual": -4.125541999999999,
     "revenueEstimate": null,
     "revenueActual": 765687287,
+    "source": "finnhub"
+  },
+  {
+    "symbol": "WILC",
+    "date": "2026-11-29",
+    "hour": "",
+    "epsEstimate": null,
+    "epsActual": null,
+    "revenueEstimate": null,
+    "revenueActual": null,
     "source": "finnhub"
   },
   {
