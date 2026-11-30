@@ -2194,9 +2194,9 @@
     "date": "2026-11-30",
     "hour": "bmo",
     "epsEstimate": 0.0643,
-    "epsActual": null,
+    "epsActual": 0.08,
     "revenueEstimate": 11598420,
-    "revenueActual": null,
+    "revenueActual": 12960000,
     "source": "finnhub"
   },
   {
@@ -2274,9 +2274,9 @@
     "date": "2026-11-30",
     "hour": "bmo",
     "epsEstimate": 0.0404,
-    "epsActual": null,
+    "epsActual": 0.12,
     "revenueEstimate": 21528150,
-    "revenueActual": null,
+    "revenueActual": 18700000,
     "source": "finnhub"
   },
   {
@@ -2342,11 +2342,11 @@
   {
     "symbol": "TRX",
     "date": "2026-11-30",
-    "hour": "",
+    "hour": "bmo",
     "epsEstimate": 0.0202,
-    "epsActual": null,
+    "epsActual": 0.02,
     "revenueEstimate": 36830326,
-    "revenueActual": null,
+    "revenueActual": 36370000,
     "source": "finnhub"
   },
   {
@@ -3486,6 +3486,1146 @@
     "epsEstimate": null,
     "epsActual": null,
     "revenueEstimate": null,
+    "revenueActual": null,
+    "source": "finnhub"
+  },
+  {
+    "symbol": "ALZN",
+    "date": "2026-12-07",
+    "hour": "",
+    "epsEstimate": -0.2346,
+    "epsActual": null,
+    "revenueEstimate": 0,
+    "revenueActual": null,
+    "source": "finnhub"
+  },
+  {
+    "symbol": "ARQQ",
+    "date": "2026-12-07",
+    "hour": "amc",
+    "epsEstimate": null,
+    "epsActual": null,
+    "revenueEstimate": null,
+    "revenueActual": null,
+    "source": "finnhub"
+  },
+  {
+    "symbol": "ASGI",
+    "date": "2026-12-07",
+    "hour": "",
+    "epsEstimate": null,
+    "epsActual": null,
+    "revenueEstimate": null,
+    "revenueActual": null,
+    "source": "finnhub"
+  },
+  {
+    "symbol": "ASO",
+    "date": "2026-12-07",
+    "hour": "",
+    "epsEstimate": 1.3261,
+    "epsActual": null,
+    "revenueEstimate": 1451721217,
+    "revenueActual": null,
+    "source": "finnhub"
+  },
+  {
+    "symbol": "BCV",
+    "date": "2026-12-07",
+    "hour": "",
+    "epsEstimate": null,
+    "epsActual": null,
+    "revenueEstimate": null,
+    "revenueActual": null,
+    "source": "finnhub"
+  },
+  {
+    "symbol": "CAL",
+    "date": "2026-12-07",
+    "hour": "",
+    "epsEstimate": 0.6599,
+    "epsActual": null,
+    "revenueEstimate": 809789043,
+    "revenueActual": null,
+    "source": "finnhub"
+  },
+  {
+    "symbol": "CGNT",
+    "date": "2026-12-07",
+    "hour": "",
+    "epsEstimate": 0.1156,
+    "epsActual": null,
+    "revenueEstimate": 114988680,
+    "revenueActual": null,
+    "source": "finnhub"
+  },
+  {
+    "symbol": "COE",
+    "date": "2026-12-07",
+    "hour": "",
+    "epsEstimate": null,
+    "epsActual": null,
+    "revenueEstimate": null,
+    "revenueActual": null,
+    "source": "finnhub"
+  },
+  {
+    "symbol": "CPZ",
+    "date": "2026-12-07",
+    "hour": "",
+    "epsEstimate": null,
+    "epsActual": null,
+    "revenueEstimate": null,
+    "revenueActual": null,
+    "source": "finnhub"
+  },
+  {
+    "symbol": "CUPR",
+    "date": "2026-12-07",
+    "hour": "",
+    "epsEstimate": null,
+    "epsActual": null,
+    "revenueEstimate": null,
+    "revenueActual": null,
+    "source": "finnhub"
+  },
+  {
+    "symbol": "DBI",
+    "date": "2026-12-07",
+    "hour": "",
+    "epsEstimate": 0.3131,
+    "epsActual": null,
+    "revenueEstimate": 771700600,
+    "revenueActual": null,
+    "source": "finnhub"
+  },
+  {
+    "symbol": "DLHC",
+    "date": "2026-12-07",
+    "hour": "",
+    "epsEstimate": -0.2856,
+    "epsActual": null,
+    "revenueEstimate": 37740000,
+    "revenueActual": null,
+    "source": "finnhub"
+  },
+  {
+    "symbol": "ECF",
+    "date": "2026-12-07",
+    "hour": "",
+    "epsEstimate": null,
+    "epsActual": null,
+    "revenueEstimate": null,
+    "revenueActual": null,
+    "source": "finnhub"
+  },
+  {
+    "symbol": "GENC",
+    "date": "2026-12-07",
+    "hour": "",
+    "epsEstimate": 0.1734,
+    "epsActual": null,
+    "revenueEstimate": 26826000,
+    "revenueActual": null,
+    "source": "finnhub"
+  },
+  {
+    "symbol": "GME",
+    "date": "2026-12-07",
+    "hour": "",
+    "epsEstimate": 0.3737,
+    "epsActual": null,
+    "revenueEstimate": 790148250,
+    "revenueActual": null,
+    "source": "finnhub"
+  },
+  {
+    "symbol": "GWLL",
+    "date": "2026-12-07",
+    "hour": "",
+    "epsEstimate": null,
+    "epsActual": null,
+    "revenueEstimate": null,
+    "revenueActual": null,
+    "source": "finnhub"
+  },
+  {
+    "symbol": "HQH",
+    "date": "2026-12-07",
+    "hour": "",
+    "epsEstimate": null,
+    "epsActual": null,
+    "revenueEstimate": null,
+    "revenueActual": null,
+    "source": "finnhub"
+  },
+  {
+    "symbol": "LICT",
+    "date": "2026-12-07",
+    "hour": "",
+    "epsEstimate": null,
+    "epsActual": null,
+    "revenueEstimate": null,
+    "revenueActual": null,
+    "source": "finnhub"
+  },
+  {
+    "symbol": "MIND",
+    "date": "2026-12-07",
+    "hour": "",
+    "epsEstimate": -0.1428,
+    "epsActual": null,
+    "revenueEstimate": 6120000,
+    "revenueActual": null,
+    "source": "finnhub"
+  },
+  {
+    "symbol": "MOMO",
+    "date": "2026-12-07",
+    "hour": "",
+    "epsEstimate": 1.3668,
+    "epsActual": null,
+    "revenueEstimate": 2488232543,
+    "revenueActual": null,
+    "source": "finnhub"
+  },
+  {
+    "symbol": "NMEX",
+    "date": "2026-12-07",
+    "hour": "",
+    "epsEstimate": null,
+    "epsActual": null,
+    "revenueEstimate": null,
+    "revenueActual": null,
+    "source": "finnhub"
+  },
+  {
+    "symbol": "ODC",
+    "date": "2026-12-07",
+    "hour": "",
+    "epsEstimate": null,
+    "epsActual": null,
+    "revenueEstimate": null,
+    "revenueActual": null,
+    "source": "finnhub"
+  },
+  {
+    "symbol": "OLLI",
+    "date": "2026-12-07",
+    "hour": "",
+    "epsEstimate": 0.7863,
+    "epsActual": null,
+    "revenueEstimate": 690631585,
+    "revenueActual": null,
+    "source": "finnhub"
+  },
+  {
+    "symbol": "PLAY",
+    "date": "2026-12-07",
+    "hour": "",
+    "epsEstimate": -1.4359,
+    "epsActual": null,
+    "revenueEstimate": 457556424,
+    "revenueActual": null,
+    "source": "finnhub"
+  },
+  {
+    "symbol": "PPYA",
+    "date": "2026-12-07",
+    "hour": "",
+    "epsEstimate": null,
+    "epsActual": null,
+    "revenueEstimate": null,
+    "revenueActual": null,
+    "source": "finnhub"
+  },
+  {
+    "symbol": "TOL",
+    "date": "2026-12-07",
+    "hour": "amc",
+    "epsEstimate": 4.9556,
+    "epsActual": null,
+    "revenueEstimate": 3551547567,
+    "revenueActual": null,
+    "source": "finnhub"
+  },
+  {
+    "symbol": "VIRC",
+    "date": "2026-12-07",
+    "hour": "",
+    "epsEstimate": -0.1224,
+    "epsActual": null,
+    "revenueEstimate": 50490000,
+    "revenueActual": null,
+    "source": "finnhub"
+  },
+  {
+    "symbol": "VNCE",
+    "date": "2026-12-07",
+    "hour": "",
+    "epsEstimate": 0.3621,
+    "epsActual": null,
+    "revenueEstimate": 96251280,
+    "revenueActual": null,
+    "source": "finnhub"
+  },
+  {
+    "symbol": "WEBC",
+    "date": "2026-12-07",
+    "hour": "",
+    "epsEstimate": null,
+    "epsActual": null,
+    "revenueEstimate": null,
+    "revenueActual": null,
+    "source": "finnhub"
+  },
+  {
+    "symbol": "YQ",
+    "date": "2026-12-07",
+    "hour": "",
+    "epsEstimate": -0.0206,
+    "epsActual": null,
+    "revenueEstimate": 108325100,
+    "revenueActual": null,
+    "source": "finnhub"
+  },
+  {
+    "symbol": "ALOT",
+    "date": "2026-12-08",
+    "hour": "",
+    "epsEstimate": null,
+    "epsActual": null,
+    "revenueEstimate": null,
+    "revenueActual": null,
+    "source": "finnhub"
+  },
+  {
+    "symbol": "ANTA",
+    "date": "2026-12-08",
+    "hour": "",
+    "epsEstimate": 0.1224,
+    "epsActual": null,
+    "revenueEstimate": 11679000,
+    "revenueActual": null,
+    "source": "finnhub"
+  },
+  {
+    "symbol": "AVAV",
+    "date": "2026-12-08",
+    "hour": "",
+    "epsEstimate": 0.3963,
+    "epsActual": null,
+    "revenueEstimate": 520823648,
+    "revenueActual": null,
+    "source": "finnhub"
+  },
+  {
+    "symbol": "AZO",
+    "date": "2026-12-08",
+    "hour": "",
+    "epsEstimate": 35.6189,
+    "epsActual": null,
+    "revenueEstimate": 4994364655,
+    "revenueActual": null,
+    "source": "finnhub"
+  },
+  {
+    "symbol": "BNED",
+    "date": "2026-12-08",
+    "hour": "",
+    "epsEstimate": 0.8568,
+    "epsActual": null,
+    "revenueEstimate": 686405940,
+    "revenueActual": null,
+    "source": "finnhub"
+  },
+  {
+    "symbol": "BRC",
+    "date": "2026-12-08",
+    "hour": "",
+    "epsEstimate": 1.4494,
+    "epsActual": null,
+    "revenueEstimate": 712813560,
+    "revenueActual": null,
+    "source": "finnhub"
+  },
+  {
+    "symbol": "BRZE",
+    "date": "2026-12-08",
+    "hour": "",
+    "epsEstimate": 0.1429,
+    "epsActual": null,
+    "revenueEstimate": 234464972,
+    "revenueActual": null,
+    "source": "finnhub"
+  },
+  {
+    "symbol": "CASY",
+    "date": "2026-12-08",
+    "hour": "",
+    "epsEstimate": 6.0149,
+    "epsActual": null,
+    "revenueEstimate": 5627288938,
+    "revenueActual": null,
+    "source": "finnhub"
+  },
+  {
+    "symbol": "CNM",
+    "date": "2026-12-08",
+    "hour": "",
+    "epsEstimate": 0.8952,
+    "epsActual": null,
+    "revenueEstimate": 2175165077,
+    "revenueActual": null,
+    "source": "finnhub"
+  },
+  {
+    "symbol": "GIII",
+    "date": "2026-12-08",
+    "hour": "",
+    "epsEstimate": 1.443,
+    "epsActual": null,
+    "revenueEstimate": 886314720,
+    "revenueActual": null,
+    "source": "finnhub"
+  },
+  {
+    "symbol": "GLOO",
+    "date": "2026-12-08",
+    "hour": "",
+    "epsEstimate": null,
+    "epsActual": null,
+    "revenueEstimate": null,
+    "revenueActual": null,
+    "source": "finnhub"
+  },
+  {
+    "symbol": "JILL",
+    "date": "2026-12-08",
+    "hour": "",
+    "epsEstimate": 0.7364,
+    "epsActual": null,
+    "revenueEstimate": 160711200,
+    "revenueActual": null,
+    "source": "finnhub"
+  },
+  {
+    "symbol": "KITL",
+    "date": "2026-12-08",
+    "hour": "",
+    "epsEstimate": null,
+    "epsActual": null,
+    "revenueEstimate": null,
+    "revenueActual": null,
+    "source": "finnhub"
+  },
+  {
+    "symbol": "MAMA",
+    "date": "2026-12-08",
+    "hour": "",
+    "epsEstimate": 0.0555,
+    "epsActual": null,
+    "revenueEstimate": 57044183,
+    "revenueActual": null,
+    "source": "finnhub"
+  },
+  {
+    "symbol": "NAVN",
+    "date": "2026-12-08",
+    "hour": "",
+    "epsEstimate": 0.1186,
+    "epsActual": null,
+    "revenueEstimate": 259395812,
+    "revenueActual": null,
+    "source": "finnhub"
+  },
+  {
+    "symbol": "OCCI",
+    "date": "2026-12-08",
+    "hour": "",
+    "epsEstimate": 0.2448,
+    "epsActual": null,
+    "revenueEstimate": 10000080,
+    "revenueActual": null,
+    "source": "finnhub"
+  },
+  {
+    "symbol": "OXM",
+    "date": "2026-12-08",
+    "hour": "",
+    "epsEstimate": -1.3004,
+    "epsActual": null,
+    "revenueEstimate": 296695075,
+    "revenueActual": null,
+    "source": "finnhub"
+  },
+  {
+    "symbol": "SAIL",
+    "date": "2026-12-08",
+    "hour": "",
+    "epsEstimate": 0.0827,
+    "epsActual": null,
+    "revenueEstimate": 334925241,
+    "revenueActual": null,
+    "source": "finnhub"
+  },
+  {
+    "symbol": "SKIL",
+    "date": "2026-12-08",
+    "hour": "",
+    "epsEstimate": 1.3709,
+    "epsActual": null,
+    "revenueEstimate": 97858800,
+    "revenueActual": null,
+    "source": "finnhub"
+  },
+  {
+    "symbol": "SNPS",
+    "date": "2026-12-08",
+    "hour": "amc",
+    "epsEstimate": 4.2059,
+    "epsActual": null,
+    "revenueEstimate": 2609825611,
+    "revenueActual": null,
+    "source": "finnhub"
+  },
+  {
+    "symbol": "SUNB",
+    "date": "2026-12-08",
+    "hour": "",
+    "epsEstimate": 1.3011,
+    "epsActual": null,
+    "revenueEstimate": 3311222766,
+    "revenueActual": null,
+    "source": "finnhub"
+  },
+  {
+    "symbol": "UNFI",
+    "date": "2026-12-08",
+    "hour": "",
+    "epsEstimate": 0.6949,
+    "epsActual": null,
+    "revenueEstimate": 7957435364,
+    "revenueActual": null,
+    "source": "finnhub"
+  },
+  {
+    "symbol": "USAU",
+    "date": "2026-12-08",
+    "hour": "",
+    "epsEstimate": -0.2397,
+    "epsActual": null,
+    "revenueEstimate": null,
+    "revenueActual": null,
+    "source": "finnhub"
+  },
+  {
+    "symbol": "VLGEA",
+    "date": "2026-12-08",
+    "hour": "",
+    "epsEstimate": null,
+    "epsActual": null,
+    "revenueEstimate": null,
+    "revenueActual": null,
+    "source": "finnhub"
+  },
+  {
+    "symbol": "WOOF",
+    "date": "2026-12-08",
+    "hour": "",
+    "epsEstimate": 0.0407,
+    "epsActual": null,
+    "revenueEstimate": 1504786518,
+    "revenueActual": null,
+    "source": "finnhub"
+  },
+  {
+    "symbol": "YEXT",
+    "date": "2026-12-08",
+    "hour": "",
+    "epsEstimate": 0.1938,
+    "epsActual": null,
+    "revenueEstimate": 114036000,
+    "revenueActual": null,
+    "source": "finnhub"
+  },
+  {
+    "symbol": "ADBE",
+    "date": "2026-12-09",
+    "hour": "amc",
+    "epsEstimate": 6.4551,
+    "epsActual": null,
+    "revenueEstimate": 6965492239,
+    "revenueActual": null,
+    "source": "finnhub"
+  },
+  {
+    "symbol": "AVGO",
+    "date": "2026-12-09",
+    "hour": "amc",
+    "epsEstimate": 3.8912,
+    "epsActual": null,
+    "revenueEstimate": 35590288667,
+    "revenueActual": null,
+    "source": "finnhub"
+  },
+  {
+    "symbol": "CHWY",
+    "date": "2026-12-09",
+    "hour": "",
+    "epsEstimate": 0.1887,
+    "epsActual": null,
+    "revenueEstimate": 3408179529,
+    "revenueActual": null,
+    "source": "finnhub"
+  },
+  {
+    "symbol": "CMTL",
+    "date": "2026-12-09",
+    "hour": "",
+    "epsEstimate": -0.1632,
+    "epsActual": null,
+    "revenueEstimate": 65732880,
+    "revenueActual": null,
+    "source": "finnhub"
+  },
+  {
+    "symbol": "CPB",
+    "date": "2026-12-09",
+    "hour": "",
+    "epsEstimate": 0.4166,
+    "epsActual": null,
+    "revenueEstimate": 2587044300,
+    "revenueActual": null,
+    "source": "finnhub"
+  },
+  {
+    "symbol": "CSPI",
+    "date": "2026-12-09",
+    "hour": "",
+    "epsEstimate": null,
+    "epsActual": null,
+    "revenueEstimate": null,
+    "revenueActual": null,
+    "source": "finnhub"
+  },
+  {
+    "symbol": "CULP",
+    "date": "2026-12-09",
+    "hour": "",
+    "epsEstimate": -0.0204,
+    "epsActual": null,
+    "revenueEstimate": 55052460,
+    "revenueActual": null,
+    "source": "finnhub"
+  },
+  {
+    "symbol": "DAKT",
+    "date": "2026-12-09",
+    "hour": "",
+    "epsEstimate": 0.3162,
+    "epsActual": null,
+    "revenueEstimate": 230349996,
+    "revenueActual": null,
+    "source": "finnhub"
+  },
+  {
+    "symbol": "HNNA",
+    "date": "2026-12-09",
+    "hour": "",
+    "epsEstimate": null,
+    "epsActual": null,
+    "revenueEstimate": null,
+    "revenueActual": null,
+    "source": "finnhub"
+  },
+  {
+    "symbol": "JACK",
+    "date": "2026-12-09",
+    "hour": "amc",
+    "epsEstimate": 0.4367,
+    "epsActual": null,
+    "revenueEstimate": 258663921,
+    "revenueActual": null,
+    "source": "finnhub"
+  },
+  {
+    "symbol": "KEQU",
+    "date": "2026-12-09",
+    "hour": "",
+    "epsEstimate": null,
+    "epsActual": null,
+    "revenueEstimate": null,
+    "revenueActual": null,
+    "source": "finnhub"
+  },
+  {
+    "symbol": "KFY",
+    "date": "2026-12-09",
+    "hour": "",
+    "epsEstimate": 1.3787,
+    "epsActual": null,
+    "revenueEstimate": 881338625,
+    "revenueActual": null,
+    "source": "finnhub"
+  },
+  {
+    "symbol": "LULU",
+    "date": "2026-12-09",
+    "hour": "amc",
+    "epsEstimate": 1.126,
+    "epsActual": null,
+    "revenueEstimate": 2361410364,
+    "revenueActual": null,
+    "source": "finnhub"
+  },
+  {
+    "symbol": "MAYS",
+    "date": "2026-12-09",
+    "hour": "",
+    "epsEstimate": null,
+    "epsActual": null,
+    "revenueEstimate": null,
+    "revenueActual": null,
+    "source": "finnhub"
+  },
+  {
+    "symbol": "MTN",
+    "date": "2026-12-09",
+    "hour": "",
+    "epsEstimate": -5.5936,
+    "epsActual": null,
+    "revenueEstimate": 278257272,
+    "revenueActual": null,
+    "source": "finnhub"
+  },
+  {
+    "symbol": "NTRB",
+    "date": "2026-12-09",
+    "hour": "",
+    "epsEstimate": null,
+    "epsActual": null,
+    "revenueEstimate": null,
+    "revenueActual": null,
+    "source": "finnhub"
+  },
+  {
+    "symbol": "PLAB",
+    "date": "2026-12-09",
+    "hour": "",
+    "epsEstimate": 0.4862,
+    "epsActual": null,
+    "revenueEstimate": 221278463,
+    "revenueActual": null,
+    "source": "finnhub"
+  },
+  {
+    "symbol": "PPIH",
+    "date": "2026-12-09",
+    "hour": "",
+    "epsEstimate": 0.5202,
+    "epsActual": null,
+    "revenueEstimate": 65280000,
+    "revenueActual": null,
+    "source": "finnhub"
+  },
+  {
+    "symbol": "RH",
+    "date": "2026-12-09",
+    "hour": "",
+    "epsEstimate": 0.7237,
+    "epsActual": null,
+    "revenueEstimate": 960758322,
+    "revenueActual": null,
+    "source": "finnhub"
+  },
+  {
+    "symbol": "SGU",
+    "date": "2026-12-09",
+    "hour": "",
+    "epsEstimate": null,
+    "epsActual": null,
+    "revenueEstimate": null,
+    "revenueActual": null,
+    "source": "finnhub"
+  },
+  {
+    "symbol": "THO",
+    "date": "2026-12-09",
+    "hour": "",
+    "epsEstimate": 0.158,
+    "epsActual": null,
+    "revenueEstimate": 2281696211,
+    "revenueActual": null,
+    "source": "finnhub"
+  },
+  {
+    "symbol": "VGES",
+    "date": "2026-12-09",
+    "hour": "",
+    "epsEstimate": null,
+    "epsActual": null,
+    "revenueEstimate": null,
+    "revenueActual": null,
+    "source": "finnhub"
+  },
+  {
+    "symbol": "WLY",
+    "date": "2026-12-09",
+    "hour": "",
+    "epsEstimate": 1.2524,
+    "epsActual": null,
+    "revenueEstimate": 452480000,
+    "revenueActual": null,
+    "source": "finnhub"
+  },
+  {
+    "symbol": "ATGN",
+    "date": "2026-12-10",
+    "hour": "",
+    "epsEstimate": null,
+    "epsActual": null,
+    "revenueEstimate": null,
+    "revenueActual": null,
+    "source": "finnhub"
+  },
+  {
+    "symbol": "AXR",
+    "date": "2026-12-10",
+    "hour": "",
+    "epsEstimate": 0.2222,
+    "epsActual": null,
+    "revenueEstimate": 9544500,
+    "revenueActual": null,
+    "source": "finnhub"
+  },
+  {
+    "symbol": "BIRK",
+    "date": "2026-12-10",
+    "hour": "bmo",
+    "epsEstimate": 0.4798,
+    "epsActual": null,
+    "revenueEstimate": 620255319,
+    "revenueActual": null,
+    "source": "finnhub"
+  },
+  {
+    "symbol": "BUKS",
+    "date": "2026-12-10",
+    "hour": "",
+    "epsEstimate": null,
+    "epsActual": null,
+    "revenueEstimate": null,
+    "revenueActual": null,
+    "source": "finnhub"
+  },
+  {
+    "symbol": "CIEN",
+    "date": "2026-12-10",
+    "hour": "bmo",
+    "epsEstimate": 2.1299,
+    "epsActual": null,
+    "revenueEstimate": 1794467956,
+    "revenueActual": null,
+    "source": "finnhub"
+  },
+  {
+    "symbol": "CLEV",
+    "date": "2026-12-10",
+    "hour": "",
+    "epsEstimate": null,
+    "epsActual": null,
+    "revenueEstimate": null,
+    "revenueActual": null,
+    "source": "finnhub"
+  },
+  {
+    "symbol": "COST",
+    "date": "2026-12-10",
+    "hour": "",
+    "epsEstimate": 5.0204,
+    "epsActual": null,
+    "revenueEstimate": 75976096176,
+    "revenueActual": null,
+    "source": "finnhub"
+  },
+  {
+    "symbol": "EDSA",
+    "date": "2026-12-10",
+    "hour": "amc",
+    "epsEstimate": -0.595,
+    "epsActual": null,
+    "revenueEstimate": 0,
+    "revenueActual": null,
+    "source": "finnhub"
+  },
+  {
+    "symbol": "ESOA",
+    "date": "2026-12-10",
+    "hour": "",
+    "epsEstimate": 0.187,
+    "epsActual": null,
+    "revenueEstimate": 139467996,
+    "revenueActual": null,
+    "source": "finnhub"
+  },
+  {
+    "symbol": "FGPR",
+    "date": "2026-12-10",
+    "hour": "",
+    "epsEstimate": null,
+    "epsActual": null,
+    "revenueEstimate": null,
+    "revenueActual": null,
+    "source": "finnhub"
+  },
+  {
+    "symbol": "GTIM",
+    "date": "2026-12-10",
+    "hour": "",
+    "epsEstimate": null,
+    "epsActual": null,
+    "revenueEstimate": null,
+    "revenueActual": null,
+    "source": "finnhub"
+  },
+  {
+    "symbol": "HOFT",
+    "date": "2026-12-10",
+    "hour": "",
+    "epsEstimate": 0.306,
+    "epsActual": null,
+    "revenueEstimate": 71181210,
+    "revenueActual": null,
+    "source": "finnhub"
+  },
+  {
+    "symbol": "HYFT",
+    "date": "2026-12-10",
+    "hour": "",
+    "epsEstimate": -0.0918,
+    "epsActual": null,
+    "revenueEstimate": 4373760,
+    "revenueActual": null,
+    "source": "finnhub"
+  },
+  {
+    "symbol": "ITOX",
+    "date": "2026-12-10",
+    "hour": "",
+    "epsEstimate": null,
+    "epsActual": null,
+    "revenueEstimate": null,
+    "revenueActual": null,
+    "source": "finnhub"
+  },
+  {
+    "symbol": "JBL",
+    "date": "2026-12-10",
+    "hour": "",
+    "epsEstimate": 4.0907,
+    "epsActual": null,
+    "revenueEstimate": 11029594910,
+    "revenueActual": null,
+    "source": "finnhub"
+  },
+  {
+    "symbol": "KMTS",
+    "date": "2026-12-10",
+    "hour": "",
+    "epsEstimate": -0.6164,
+    "epsActual": null,
+    "revenueEstimate": 32729984,
+    "revenueActual": null,
+    "source": "finnhub"
+  },
+  {
+    "symbol": "LAKE",
+    "date": "2026-12-10",
+    "hour": "",
+    "epsEstimate": -0.0153,
+    "epsActual": null,
+    "revenueEstimate": 51037485,
+    "revenueActual": null,
+    "source": "finnhub"
+  },
+  {
+    "symbol": "LBSR",
+    "date": "2026-12-10",
+    "hour": "",
+    "epsEstimate": null,
+    "epsActual": null,
+    "revenueEstimate": null,
+    "revenueActual": null,
+    "source": "finnhub"
+  },
+  {
+    "symbol": "LIVE",
+    "date": "2026-12-10",
+    "hour": "bmo",
+    "epsEstimate": null,
+    "epsActual": null,
+    "revenueEstimate": null,
+    "revenueActual": null,
+    "source": "finnhub"
+  },
+  {
+    "symbol": "LOVE",
+    "date": "2026-12-10",
+    "hour": "",
+    "epsEstimate": -0.6895,
+    "epsActual": null,
+    "revenueEstimate": 146840903,
+    "revenueActual": null,
+    "source": "finnhub"
+  },
+  {
+    "symbol": "MITK",
+    "date": "2026-12-10",
+    "hour": "amc",
+    "epsEstimate": 0.1714,
+    "epsActual": null,
+    "revenueEstimate": 45602772,
+    "revenueActual": null,
+    "source": "finnhub"
+  },
+  {
+    "symbol": "MSB",
+    "date": "2026-12-10",
+    "hour": "",
+    "epsEstimate": null,
+    "epsActual": null,
+    "revenueEstimate": null,
+    "revenueActual": null,
+    "source": "finnhub"
+  },
+  {
+    "symbol": "NX",
+    "date": "2026-12-10",
+    "hour": "",
+    "epsEstimate": 0.7725,
+    "epsActual": null,
+    "revenueEstimate": 513690355,
+    "revenueActual": null,
+    "source": "finnhub"
+  },
+  {
+    "symbol": "PL",
+    "date": "2026-12-10",
+    "hour": "",
+    "epsEstimate": -0.0282,
+    "epsActual": null,
+    "revenueEstimate": 107399469,
+    "revenueActual": null,
+    "source": "finnhub"
+  },
+  {
+    "symbol": "PPIH",
+    "date": "2026-12-10",
+    "hour": "",
+    "epsEstimate": 0.5202,
+    "epsActual": null,
+    "revenueEstimate": 65280000,
+    "revenueActual": null,
+    "source": "finnhub"
+  },
+  {
+    "symbol": "PRKA",
+    "date": "2026-12-10",
+    "hour": "",
+    "epsEstimate": null,
+    "epsActual": null,
+    "revenueEstimate": null,
+    "revenueActual": null,
+    "source": "finnhub"
+  },
+  {
+    "symbol": "PTIV",
+    "date": "2026-12-10",
+    "hour": "",
+    "epsEstimate": null,
+    "epsActual": null,
+    "revenueEstimate": null,
+    "revenueActual": null,
+    "source": "finnhub"
+  },
+  {
+    "symbol": "RENT",
+    "date": "2026-12-10",
+    "hour": "",
+    "epsEstimate": null,
+    "epsActual": null,
+    "revenueEstimate": null,
+    "revenueActual": null,
+    "source": "finnhub"
+  },
+  {
+    "symbol": "SCHL",
+    "date": "2026-12-10",
+    "hour": "",
+    "epsEstimate": 3.5904,
+    "epsActual": null,
+    "revenueEstimate": 571263750,
+    "revenueActual": null,
+    "source": "finnhub"
+  },
+  {
+    "symbol": "SFIX",
+    "date": "2026-12-10",
+    "hour": "",
+    "epsEstimate": -0.0816,
+    "epsActual": null,
+    "revenueEstimate": 332722776,
+    "revenueActual": null,
+    "source": "finnhub"
+  },
+  {
+    "symbol": "VRA",
+    "date": "2026-12-10",
+    "hour": "",
+    "epsEstimate": -0.202,
+    "epsActual": null,
+    "revenueEstimate": 57689180,
+    "revenueActual": null,
+    "source": "finnhub"
+  },
+  {
+    "symbol": "FWDI",
+    "date": "2026-12-11",
+    "hour": "",
+    "epsEstimate": 0.0374,
+    "epsActual": null,
+    "revenueEstimate": 12729936,
+    "revenueActual": null,
+    "source": "finnhub"
+  },
+  {
+    "symbol": "JOUT",
+    "date": "2026-12-11",
+    "hour": "",
+    "epsEstimate": -0.6018,
+    "epsActual": null,
+    "revenueEstimate": 127631580,
+    "revenueActual": null,
+    "source": "finnhub"
+  },
+  {
+    "symbol": "NASB",
+    "date": "2026-12-11",
+    "hour": "",
+    "epsEstimate": null,
+    "epsActual": null,
+    "revenueEstimate": null,
+    "revenueActual": null,
+    "source": "finnhub"
+  },
+  {
+    "symbol": "PFX",
+    "date": "2026-12-11",
+    "hour": "",
+    "epsEstimate": 0.606,
+    "epsActual": null,
+    "revenueEstimate": 5858000,
     "revenueActual": null,
     "source": "finnhub"
   }
