@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T00:11:32Z",
+  "generated_at": "2026-12-01T17:35:28Z",
   "stewardship_start": "2025-01-15",
   "stewardship_note": "Carson began making investment decisions 2025-01-15. Returns here are HIS stewardship record, not the strategy's full inception (which the Performance tab shows separately).",
   "sleeves": {
@@ -7,84 +7,86 @@
       "stewardship_start": "2025-01-15",
       "stewardship_label": "since stewardship (2025-01-15)",
       "data_start": "2011-10-02",
-      "current_value": 662093.36,
+      "current_value": 663325.24,
       "returns": {
-        "week": 2.73,
-        "mtd": null,
-        "qtd": 4.34,
-        "ytd": 19.49,
-        "since_stewardship": 39.42
+        "week": 2.92,
+        "mtd": 0.0,
+        "qtd": 4.54,
+        "ytd": 19.71,
+        "since_stewardship": 39.68
       },
       "bm_basis": "total_return",
       "benchmarks": {
         "DVY": {
           "returns": {
-            "week": 2.28,
-            "mtd": null,
-            "qtd": 6.13,
-            "ytd": 16.36,
-            "since_stewardship": 29.73
+            "week": 1.33,
+            "mtd": 0.0,
+            "qtd": 5.14,
+            "ytd": 15.27,
+            "since_stewardship": 28.52
           },
           "active_return": {
-            "week": 0.45,
-            "qtd": -1.79,
-            "ytd": 3.13,
-            "since_stewardship": 9.69
+            "week": 1.59,
+            "mtd": 0.0,
+            "qtd": -0.6,
+            "ytd": 4.44,
+            "since_stewardship": 11.16
           }
         },
         "SPY": {
           "returns": {
-            "week": 1.33,
-            "mtd": null,
-            "qtd": -4.67,
-            "ytd": 7.44,
-            "since_stewardship": 25.28
+            "week": 2.69,
+            "mtd": 0.0,
+            "qtd": -3.38,
+            "ytd": 8.89,
+            "since_stewardship": 26.97
           },
           "active_return": {
-            "week": 1.4,
-            "qtd": 9.01,
-            "ytd": 12.05,
-            "since_stewardship": 14.14
+            "week": 0.23,
+            "mtd": 0.0,
+            "qtd": 7.92,
+            "ytd": 10.82,
+            "since_stewardship": 12.71
           }
         }
       },
       "risk_metrics": {
         "DVY": {
           "max_drawdown": -17.15,
-          "current_drawdown": -2.42,
-          "annualized_volatility": 16.43,
-          "annualized_return": 19.55,
+          "current_drawdown": -2.24,
+          "annualized_volatility": 16.4,
+          "annualized_return": 19.58,
           "sharpe": 0.93,
           "sortino": 1.34,
-          "information_ratio": 0.5,
+          "information_ratio": 0.57,
           "tracking_error": 9.1,
           "beta": 0.97,
           "correlation": 0.83,
           "up_capture": 84.71,
-          "down_capture": 92.65,
-          "batting_average": 59.1,
+          "down_capture": 92.3,
+          "batting_average": 60.9,
           "best_month": 8.74,
           "worst_month": -5.98,
-          "months": 22,
+          "months": 23,
           "risk_free_annual": 4.3
         },
         "SPY": {
           "max_drawdown": -17.15,
-          "current_drawdown": -2.42,
-          "annualized_volatility": 16.43,
-          "annualized_return": 19.55,
+          "current_drawdown": -2.24,
+          "annualized_volatility": 16.4,
+          "annualized_return": 19.58,
           "sharpe": 0.93,
           "sortino": 1.34,
-          "information_ratio": 0.64,
+          "information_ratio": 0.57,
           "tracking_error": 10.49,
-          "beta": 0.76,
+          "beta": 0.75,
           "correlation": 0.81,
-          "up_capture": 56.64,
+          "up_capture": 55.88,
           "down_capture": 80.67,
-          "batting_average": 45.5,
+          "batting_average": 43.5,
           "best_month": 8.74,
           "worst_month": -5.98,
-          "months": 22,
+          "months": 23,
           "risk_free_annual": 4.3
         }
       },
@@ -178,84 +180,86 @@
       "stewardship_start": "2025-07-28",
       "stewardship_label": "since launch (2025-07-28)",
       "data_start": "2025-07-28",
-      "current_value": 110174.8,
+      "current_value": 114064.17,
       "returns": {
-        "week": 4.01,
-        "mtd": null,
-        "qtd": -18.03,
-        "ytd": -1.43,
-        "since_stewardship": 10.17
+        "week": 7.69,
+        "mtd": 0.0,
+        "qtd": -15.14,
+        "ytd": 2.05,
+        "since_stewardship": 14.06
       },
       "bm_basis": "total_return",
       "benchmarks": {
         "IUSG": {
           "returns": {
-            "week": 1.02,
-            "mtd": null,
-            "qtd": -11.39,
-            "ytd": 2.71,
-            "since_stewardship": 11.0
+            "week": 3.58,
+            "mtd": 0.0,
+            "qtd": -9.14,
+            "ytd": 5.31,
+            "since_stewardship": 13.81
           },
           "active_return": {
-            "week": 2.99,
-            "qtd": -6.64,
-            "ytd": -4.14,
-            "since_stewardship": -0.83
+            "week": 4.11,
+            "mtd": 0.0,
+            "qtd": -6.0,
+            "ytd": -3.26,
+            "since_stewardship": 0.25
           }
         },
         "SPY": {
           "returns": {
-            "week": 1.33,
-            "mtd": null,
-            "qtd": -4.67,
-            "ytd": 7.44,
-            "since_stewardship": 15.9
+            "week": 2.71,
+            "mtd": 0.0,
+            "qtd": -3.37,
+            "ytd": 8.91,
+            "since_stewardship": 17.48
           },
           "active_return": {
-            "week": 2.68,
-            "qtd": -13.36,
-            "ytd": -8.87,
-            "since_stewardship": -5.73
+            "week": 4.98,
+            "mtd": 0.0,
+            "qtd": -11.77,
+            "ytd": -6.86,
+            "since_stewardship": -3.42
           }
         }
       },
       "risk_metrics": {
         "IUSG": {
           "max_drawdown": -27.46,
-          "current_drawdown": -21.05,
-          "annualized_volatility": 27.95,
-          "annualized_return": 7.49,
-          "sharpe": 0.11,
-          "sortino": 0.16,
-          "information_ratio": -0.04,
+          "current_drawdown": -18.27,
+          "annualized_volatility": 27.97,
+          "annualized_return": 10.24,
+          "sharpe": 0.21,
+          "sortino": 0.3,
+          "information_ratio": 0.01,
           "tracking_error": 15.47,
           "beta": 1.2,
           "correlation": 0.84,
-          "up_capture": 142.58,
+          "up_capture": 143.94,
           "down_capture": 107.56,
-          "batting_average": 50.0,
+          "batting_average": 52.9,
           "best_month": 11.03,
-          "worst_month": -10.04,
-          "months": 16,
+          "worst_month": -9.25,
+          "months": 17,
           "risk_free_annual": 4.3
         },
         "SPY": {
           "max_drawdown": -27.46,
-          "current_drawdown": -21.05,
-          "annualized_volatility": 27.95,
-          "annualized_return": 7.49,
-          "sharpe": 0.11,
-          "sortino": 0.16,
-          "information_ratio": -0.23,
-          "tracking_error": 17.98,
+          "current_drawdown": -18.27,
+          "annualized_volatility": 27.97,
+          "annualized_return": 10.24,
+          "sharpe": 0.21,
+          "sortino": 0.3,
+          "information_ratio": -0.14,
+          "tracking_error": 18.0,
           "beta": 1.63,
           "correlation": 0.83,
-          "up_capture": 269.46,
+          "up_capture": 275.12,
           "down_capture": 131.64,
-          "batting_average": 50.0,
+          "batting_average": 52.9,
           "best_month": 11.03,
-          "worst_month": -10.04,
-          "months": 16,
+          "worst_month": -9.25,
+          "months": 17,
           "risk_free_annual": 4.3
         }
       },
@@ -351,11 +355,11 @@
     "Position contribution = current value minus cost basis = UNREALIZED gain since purchase, NOT contribution measured over the since-stewardship window (per-name historical prices are not available in the committed data). Labeled accordingly."
   ],
   "combined": {
-    "since_stewardship_return": 35.25,
-    "total_value": 772268.16,
+    "since_stewardship_return": 35.92,
+    "total_value": 777389.41,
     "basis": "value-weighted blend of sleeve since-stewardship returns"
   },
   "ic_summary": {
-    "headline": "Stewardship record since 2025-01-15: Dividend +39.42% (vs DVY active +9.69%), Growth +10.17% (vs IUSG active -0.83%)."
+    "headline": "Stewardship record since 2025-01-15: Dividend +39.68% (vs DVY active +11.16%), Growth +14.06% (vs IUSG active +0.25%)."
   }
 }
