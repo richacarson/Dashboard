@@ -1233,5 +1233,30 @@
     "ticker": "DOV",
     "ex_date": "2026-11-30",
     "dps": 0.525
+  },
+  {
+    "ticker": "AEM",
+    "ex_date": "2026-12-01",
+    "dps": 0.45
+  },
+  {
+    "ticker": "HLT",
+    "ex_date": "2026-12-01",
+    "dps": 0.15
+  },
+  {
+    "ticker": "LMT",
+    "ex_date": "2026-12-01",
+    "dps": 3.6
+  },
+  {
+    "ticker": "MCD",
+    "ex_date": "2026-12-01",
+    "dps": 1.93
+  },
+  {
+    "ticker": "YUMC",
+    "ex_date": "2026-12-01",
+    "dps": 0.29
   }
 ]
