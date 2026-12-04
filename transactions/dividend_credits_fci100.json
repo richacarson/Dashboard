@@ -1258,5 +1258,20 @@
     "ticker": "YUMC",
     "ex_date": "2026-12-01",
     "dps": 0.29
+  },
+  {
+    "ticker": "LRCX",
+    "ex_date": "2026-12-02",
+    "dps": 0.33
+  },
+  {
+    "ticker": "NVDA",
+    "ex_date": "2026-12-02",
+    "dps": 0.25
+  },
+  {
+    "ticker": "SLB",
+    "ex_date": "2026-12-02",
+    "dps": 0.295
   }
 ]
