@@ -2124,9 +2124,9 @@
     "date": "2026-12-04",
     "hour": "bmo",
     "epsEstimate": null,
-    "epsActual": null,
+    "epsActual": -4.267584,
     "revenueEstimate": null,
-    "revenueActual": null,
+    "revenueActual": 374013729,
     "source": "finnhub"
   },
   {
@@ -2440,6 +2440,16 @@
     "source": "finnhub"
   },
   {
+    "symbol": "SGU",
+    "date": "2026-12-07",
+    "hour": "",
+    "epsEstimate": null,
+    "epsActual": null,
+    "revenueEstimate": null,
+    "revenueActual": null,
+    "source": "finnhub"
+  },
+  {
     "symbol": "TOL",
     "date": "2026-12-07",
     "hour": "amc",
@@ -2595,7 +2605,7 @@
     "hour": "amc",
     "epsEstimate": -0.1292,
     "epsActual": null,
-    "revenueEstimate": 56176500,
+    "revenueEstimate": null,
     "revenueActual": null,
     "source": "finnhub"
   },
@@ -3060,16 +3070,6 @@
     "source": "finnhub"
   },
   {
-    "symbol": "SGU",
-    "date": "2026-12-09",
-    "hour": "",
-    "epsEstimate": null,
-    "epsActual": null,
-    "revenueEstimate": null,
-    "revenueActual": null,
-    "source": "finnhub"
-  },
-  {
     "symbol": "THO",
     "date": "2026-12-09",
     "hour": "",
@@ -3230,16 +3230,6 @@
     "source": "finnhub"
   },
   {
-    "symbol": "KMTS",
-    "date": "2026-12-10",
-    "hour": "",
-    "epsEstimate": -0.6164,
-    "epsActual": null,
-    "revenueEstimate": 32729984,
-    "revenueActual": null,
-    "source": "finnhub"
-  },
-  {
     "symbol": "LAKE",
     "date": "2026-12-10",
     "hour": "amc",
@@ -3360,22 +3350,22 @@
     "source": "finnhub"
   },
   {
-    "symbol": "SCHL",
-    "date": "2026-12-10",
-    "hour": "",
-    "epsEstimate": 3.5904,
-    "epsActual": null,
-    "revenueEstimate": 571263750,
-    "revenueActual": null,
-    "source": "finnhub"
-  },
-  {
     "symbol": "SFIX",
     "date": "2026-12-10",
     "hour": "amc",
     "epsEstimate": -0.0775,
     "epsActual": null,
     "revenueEstimate": 332220936,
+    "revenueActual": null,
+    "source": "finnhub"
+  },
+  {
+    "symbol": "UEC",
+    "date": "2026-12-10",
+    "hour": "",
+    "epsEstimate": -0.0556,
+    "epsActual": null,
+    "revenueEstimate": 9596515,
     "revenueActual": null,
     "source": "finnhub"
   },
