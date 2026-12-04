@@ -2952,7 +2952,7 @@
   {
     "symbol": "FEIM",
     "date": "2026-12-09",
-    "hour": "",
+    "hour": "amc",
     "epsEstimate": 0.2652,
     "epsActual": null,
     "revenueEstimate": 18793500,
@@ -3362,7 +3362,7 @@
   {
     "symbol": "UEC",
     "date": "2026-12-10",
-    "hour": "",
+    "hour": "bmo",
     "epsEstimate": -0.0556,
     "epsActual": null,
     "revenueEstimate": 9596515,
@@ -3402,7 +3402,7 @@
   {
     "symbol": "JOUT",
     "date": "2026-12-11",
-    "hour": "",
+    "hour": "bmo",
     "epsEstimate": -0.6018,
     "epsActual": null,
     "revenueEstimate": 127631580,
