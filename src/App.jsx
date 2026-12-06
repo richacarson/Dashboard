@@ -541,6 +541,36 @@ function fmpUrl(path, params = {}) {
   return `https://financialmodelingprep.com${path}?${qs}`;
 }
 
+// Overnight prices (23x5). The regular quote endpoints freeze at the 8pm
+// after-hours close; extended-hours prints live in FMP's aftermarket endpoints.
+// During the overnight session this pulls the last aftermarket TRADE for the
+// whole board in one batch call, and the callers below let it win over the
+// regular quote. The trade price is a price someone actually paid — the
+// aftermarket quote endpoint carries only bid/ask, and overnight spreads run
+// wide enough that a midpoint would invent a price no trade printed at.
+// previousClose still comes from the regular quote, so the day change stays
+// measured against the prior close, exactly as during regular hours.
+// Returns { SYM: { p, t } }; {} outside the overnight session or on any
+// failure, so callers fall back to the regular quotes untouched — which is
+// also what happens if the FMP plan ever loses aftermarket access.
+async function fmpOvernightTrades(syms, key) {
+  if ((!key && !PROXY) || !syms.length) return {};
+  if (getMarketStatus().status !== "overnight") return {};
+  try {
+    const r = await fetch(fmpUrl(`/stable/batch-aftermarket-trade`, { symbols: syms.join(",") }), { cache: "no-store" });
+    if (!r.ok) return {};
+    const arr = await r.json();
+    const out = {};
+    for (const q of (Array.isArray(arr) ? arr : [])) {
+      const p = q?.price;
+      if (!q?.symbol || typeof p !== "number" || !isFinite(p) || p <= 0) continue;
+      // Aftermarket timestamps are milliseconds; the regular quote's are seconds.
+      out[q.symbol] = { p, t: q.timestamp ? new Date(q.timestamp).toISOString() : new Date().toISOString() };
+    }
+    return out;
+  } catch { return {}; }
+}
+
 // Every symbol in ONE batched call. FMP sends `access-control-allow-origin: *`, so it
 // works directly from the browser with no proxy (Yahoo has live data for these but sends
 // no CORS header, and public CORS proxies tested at ~25% success with 15s latency).
@@ -568,13 +598,20 @@ async function fmpQuotes(syms, key) {
   // {"Error Message": "Legacy Endpoint ..."} rather than an error status, so a naive ok
   // check sees success and parses nothing. That is why these quotes silently went empty.
   const batched = await get(fmpUrl(`/stable/batch-quote`, { symbols: syms.join(",") }));
-  if (syms.every((s) => batched[s])) return batched;
-  // Fill only what the batch missed. /stable/quote is single-symbol — a comma-separated
-  // list returns an empty array — so each gap needs its own request, and the results are
-  // merged rather than returned individually (returning the first would drop the others).
-  const gaps = syms.filter((s) => !batched[s]);
-  const singles = await Promise.all(gaps.map((s) => get(fmpUrl(`/stable/quote`, { symbol: s }))));
-  return Object.assign(batched, ...singles);
+  let merged = batched;
+  if (!syms.every((s) => batched[s])) {
+    // Fill only what the batch missed. /stable/quote is single-symbol — a comma-separated
+    // list returns an empty array — so each gap needs its own request, and the results are
+    // merged rather than returned individually (returning the first would drop the others).
+    const gaps = syms.filter((s) => !batched[s]);
+    const singles = await Promise.all(gaps.map((s) => get(fmpUrl(`/stable/quote`, { symbol: s }))));
+    merged = Object.assign(batched, ...singles);
+  }
+  // Overnight, the last aftermarket trade wins over the frozen regular quote;
+  // pc is untouched, so the change stays measured against the prior close.
+  const on = await fmpOvernightTrades(syms, key);
+  for (const [s, q] of Object.entries(on)) if (merged[s]) merged[s] = { ...merged[s], p: q.p };
+  return merged;
 }
 
 // The whole board in one call, in the shape the app already speaks.
@@ -622,6 +659,12 @@ async function fmpSnapshots(syms, key) {
   const gaps = syms.filter((s) => !batched[s]);
   const singles = await Promise.all(gaps.slice(0, 12).map((s) => get(fmpUrl(`/stable/quote`, { symbol: s }))));
   const merged = Object.assign(batched, ...singles.map(x => { delete x.__err; return x; }));
+  // Overnight, the last aftermarket trade wins over the frozen regular quote:
+  // price and timestamp move; pc and the regular session's open/high/low stay.
+  const on = await fmpOvernightTrades(syms, key);
+  for (const [s, q] of Object.entries(on)) {
+    if (merged[s]) { merged[s].p = q.p; merged[s].c = q.p; merged[s].t = q.t; }
+  }
   if (err && !Object.keys(merged).length) merged.__err = err;
   return merged;
 }
@@ -886,6 +929,15 @@ function getMarketStatus() {
   const day = et.getDay(); // 0=Sun, 6=Sat
   const h = et.getHours(), m = et.getMinutes();
   const mins = h * 60 + m;
+
+  // Overnight session (23x5, from Dec 6 2026): 9pm–4am ET, starting Sun–Thu
+  // nights. The evening leg keys off the day the session STARTS (Sun–Thu); the
+  // small-hours leg is the tail of a session started the night before, so it
+  // lands Mon–Fri. Friday night has no session — the week ends at Friday's 8pm
+  // close — and the 8–9pm hour on weeknights is a pause between after-hours
+  // and overnight, which falls through to closed below.
+  if (mins >= 1260 && day <= 4) return { status: "overnight", label: "Overnight", color: "#818CF8" };
+  if (mins < 240 && day >= 1 && day <= 5) return { status: "overnight", label: "Overnight", color: "#818CF8" };
 
   if (day === 0 || day === 6) return { status: "closed", label: "Weekend", color: "#F87171" };
   if (mins < 240) return { status: "closed", label: "Closed", color: "#F87171" }; // before 4am
@@ -3902,7 +3954,7 @@ Instructions:
   // Poll Finnhub for stocks with stale IEX data (no trade in last 5 minutes)
   const staleTimerRef = useRef(null);
   const pollStaleStocks = useCallback(async () => {
-    if ((!FMP_OK && !FH) || marketStatus.status !== "open") return;
+    if ((!FMP_OK && !FH) || (marketStatus.status !== "open" && marketStatus.status !== "overnight")) return;
     const now = Date.now();
     const staleThreshold = 5 * 60 * 1000; // 5 minutes
     // Dividend + growth stocks, plus the sector and digital ETFs. FCI names are
@@ -4438,7 +4490,7 @@ Instructions:
       // settings were re-reading the same number several times over — and it was two
       // Alpaca requests per tick that did it. Off still means off.
       if (refresh > 0) return Math.max(refresh * 1000, POLL_MIN_MS);
-      return marketStatus.status === "open" ? POLL_MIN_MS : null;
+      return (marketStatus.status === "open" || marketStatus.status === "overnight") ? POLL_MIN_MS : null;
     };
     const ms = getInterval();
     if (ms) {
@@ -7361,7 +7413,7 @@ Instructions:
                 </div>
                 <div style={{ marginTop: 16 }}>
                   <div style={{ fontSize: 11, fontWeight: 600, color: C.t4, textTransform: "uppercase", letterSpacing: 1.2, marginBottom: 6 }}>Auto-Refresh</div>
-                  <div style={{ fontSize: 10, color: C.t4, marginBottom: 8 }}>{refresh === null ? "Smart: refreshes while the market is open, paused when closed" : refresh === 0 ? "Manual refresh only" : `Every ${refresh}s`}</div>
+                  <div style={{ fontSize: 10, color: C.t4, marginBottom: 8 }}>{refresh === null ? "Smart: refreshes while the market is open or in the overnight session, paused when closed" : refresh === 0 ? "Manual refresh only" : `Every ${refresh}s`}</div>
                   <div style={{ display: "flex", gap: 6, flexWrap: "wrap" }}>
                     {[{ v: null, l: "Smart" }, { v: 0, l: "Off" }, { v: 1, l: "1s" }, { v: 5, l: "5s" }, { v: 15, l: "15s" }, { v: 30, l: "30s" }].map(({ v, l }) => (
                       <button key={l} onClick={() => setRefresh(v)} style={{ flex: "1 1 28%", padding: "8px 0", border: `1px solid ${refresh === v ? C.borderActive : C.border}`, background: refresh === v ? C.accentSoft : "transparent", color: refresh === v ? C.t1 : C.t3, fontSize: 12, fontWeight: 700, cursor: "pointer", fontFamily: "inherit" }}>{l}</button>
@@ -8523,6 +8575,7 @@ Instructions:
             <div style={{ fontSize: 12, color: C.t2, lineHeight: 1.4 }}>
               {marketStatus.status === "premarket" && "Pre-market hours — prices shown are from yesterday's close."}
               {marketStatus.status === "afterhours" && "After-hours trading — prices shown are from today's close."}
+              {marketStatus.status === "overnight" && "Overnight session — prices shown are from the overnight session."}
               {marketStatus.status === "closed" && "Market is closed — prices shown are from the last trading session."}
             </div>
           </div>
@@ -14555,7 +14608,7 @@ Instructions:
             </div>
             <div style={{ background: C.card, border: `1px solid ${C.border}`, borderRadius: 18, padding: "22px 20px", marginBottom: 12 }}>
               <div style={{ fontSize: 13, fontWeight: 700, color: C.t1, marginBottom: 6 }}>Auto-Refresh</div>
-              <div style={{ fontSize: 11, color: C.t4, marginBottom: 10 }}>{refresh === null ? "Smart: refreshes while the market is open, paused when closed" : refresh === 0 ? "Manual refresh only" : `Every ${refresh}s`}</div>
+              <div style={{ fontSize: 11, color: C.t4, marginBottom: 10 }}>{refresh === null ? "Smart: refreshes while the market is open or in the overnight session, paused when closed" : refresh === 0 ? "Manual refresh only" : `Every ${refresh}s`}</div>
               <div style={{ display: "flex", gap: 6, flexWrap: "wrap" }}>
                 {[{ v: null, l: "Smart" }, { v: 0, l: "Off" }, { v: 1, l: "1s" }, { v: 5, l: "5s" }, { v: 15, l: "15s" }, { v: 30, l: "30s" }].map(({ v, l }) => (
                   <button key={l} onClick={() => setRefresh(v)} style={{
