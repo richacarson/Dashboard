@@ -1273,5 +1273,35 @@
     "ticker": "SLB",
     "ex_date": "2026-12-02",
     "dps": 0.295
+  },
+  {
+    "ticker": "AGI",
+    "ex_date": "2026-12-03",
+    "dps": 0.04
+  },
+  {
+    "ticker": "FNV",
+    "ex_date": "2026-12-03",
+    "dps": 0.44
+  },
+  {
+    "ticker": "HD",
+    "ex_date": "2026-12-03",
+    "dps": 2.33
+  },
+  {
+    "ticker": "LIN",
+    "ex_date": "2026-12-03",
+    "dps": 1.6
+  },
+  {
+    "ticker": "QCOM",
+    "ex_date": "2026-12-03",
+    "dps": 0.92
+  },
+  {
+    "ticker": "NDAQ",
+    "ex_date": "2026-12-04",
+    "dps": 0.31
   }
 ]

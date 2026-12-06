@@ -448,5 +448,25 @@
     "ticker": "LRCX",
     "ex_date": "2026-12-02",
     "dps": 0.33
+  },
+  {
+    "ticker": "QCOM",
+    "ex_date": "2026-12-03",
+    "dps": 0.92
+  },
+  {
+    "ticker": "GPC",
+    "ex_date": "2026-12-04",
+    "dps": 1.063
+  },
+  {
+    "ticker": "ORI",
+    "ex_date": "2026-12-04",
+    "dps": 0.315
+  },
+  {
+    "ticker": "WM",
+    "ex_date": "2026-12-04",
+    "dps": 0.945
   }
 ]
