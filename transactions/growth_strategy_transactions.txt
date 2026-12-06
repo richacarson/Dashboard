@@ -6,6 +6,9 @@ For All Time
 Done
 Add
 Date	Transaction	Shares	Share Price $	Amount $	 
+ 	12-04-26	
+SALENVIDIA Corp
+38.3529	139.5178	5,350.91	Edit	 
  	10-13-26	
 SALEAgnico Eagle Mines Ltd
 8.2930	186.5600	1,547.14	Edit	 
