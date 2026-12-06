@@ -16,7 +16,7 @@ import { useAuth } from './lib/auth'
 
 const DEFAULT_SLEEVES = {
   dividend: { name: "Dividend Strategy", symbols: ["ABT","ADI","ADP","ATO","AVGO","CAT","CEG","CL","DGX","FAST","GD","GPC","LMT","LRCX","NTR","NWG","ORI","QCOM","SPGI","SSNC","STLD","SYK","TEL","WM","YOU"], icon: "💰" },
-  growth: { name: "Growth Strategy", symbols: ["AEM","AMD","ATAT","CNX","CRDO","CVX","FCX","FTNT","GNRC","HOOD","HRMY","HUT","KEYS","MRVL","NOW","NVDA","NXPI","OKE","PGY","SOFI","SYF","TSM","VRT","VST","YMM"], icon: "🚀" },
+  growth: { name: "Growth Strategy", symbols: ["AEM","AMD","ATAT","CNX","CRDO","CVX","FCX","FTNT","GNRC","HOOD","HRMY","HUT","KEYS","MRVL","NOW","NXPI","OKE","PGY","SOFI","SYF","TSM","VRT","VST","YMM"], icon: "🚀" },
   digital: { name: "Digital Assets", symbols: ["IBIT","ETHA"], icon: "₿" },
   sectors: { name: "Sectors", symbols: ["XLY","XLP","XLE","XLF","XLV","XLI","XLB","XLRE","XLK","IGV","XLC","XLU"], icon: "📊" },
   fci100: { name: "FCI 100", symbols: ["AAON","AAPL","ABT","ADI","ADSK","ALNY","AMAT","AMD","AMZN","ANET","APH","ARIS","ARM","ASML","ASND","AVAV","AVGO","AWK","AZN","BAM","BHP","BN","BSX","CALX","CB","CCJ","CDNS","CEG","CIEN","CLS","CME","COHR","CRDO","CSCO","DAL","DOV","DUOL","ECL","ESTC","ETN","FCX","FNV","FSLR","GE","GEHC","GEV","GLW","GMAB","GOOG","GOOGL","GWRE","HSY","INTU","ISRG","JNJ","KEYS","KLAC","LDOS","LLY","LMT","LNTH","MA","MDA","META","MKC","MOD","MRVL","MSFT","MSI","MU","MWH","NDAQ","NEE","NVDA","NVO","NXT","NYT","OSCR","PLD","PM","PTC","PWR","QCOM","RMBS","RMD","SAP","SHOP","SLB","SLDE","SMTC","SPGI","SYK","TEL","TER","TSM","TXN","VEEV","VRTX","WCN","YUMC"], icon: "🏆" },
