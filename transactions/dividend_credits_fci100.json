@@ -1303,5 +1303,20 @@
     "ticker": "NDAQ",
     "ex_date": "2026-12-04",
     "dps": 0.31
+  },
+  {
+    "ticker": "ADI",
+    "ex_date": "2026-12-07",
+    "dps": 1.1
+  },
+  {
+    "ticker": "GOOG",
+    "ex_date": "2026-12-07",
+    "dps": 0.22
+  },
+  {
+    "ticker": "GOOGL",
+    "ex_date": "2026-12-07",
+    "dps": 0.22
   }
 ]
