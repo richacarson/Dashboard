@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T10:03:01Z",
+  "generated_at": "2026-12-08T00:38:50Z",
   "stewardship_start": "2025-01-15",
   "stewardship_note": "Carson began making investment decisions 2025-01-15. Returns here are HIS stewardship record, not the strategy's full inception (which the Performance tab shows separately).",
   "sleeves": {
@@ -9,7 +9,7 @@
       "data_start": "2011-10-02",
       "current_value": 660592.04,
       "returns": {
-        "week": 0.12,
+        "week": -0.58,
         "mtd": -0.58,
         "qtd": 4.1,
         "ytd": 19.22,
@@ -19,14 +19,14 @@
       "benchmarks": {
         "DVY": {
           "returns": {
-            "week": 0.29,
+            "week": 0.47,
             "mtd": 0.47,
             "qtd": 5.51,
             "ytd": 15.68,
             "since_stewardship": 28.98
           },
           "active_return": {
-            "week": -0.17,
+            "week": -1.05,
             "mtd": -1.05,
             "qtd": -1.41,
             "ytd": 3.54,
@@ -35,14 +35,14 @@
         },
         "SPY": {
           "returns": {
-            "week": -0.66,
+            "week": -1.48,
             "mtd": -1.48,
             "qtd": -4.7,
             "ytd": 7.41,
             "since_stewardship": 25.24
           },
           "active_return": {
-            "week": 0.78,
+            "week": 0.9,
             "mtd": 0.9,
             "qtd": 8.8,
             "ytd": 11.81,
@@ -93,7 +93,7 @@
       "income": {
         "projected_annual_income": 13022.2,
         "yield_on_cost": 2.3,
-        "current_yield": 1.99,
+        "current_yield": 2.01,
         "dividend_growth_yoy": 13.21,
         "received_ytd": 12449.37,
         "received_qtr": 1893.63,
@@ -103,75 +103,75 @@
       "top_contributors": [
         {
           "ticker": "GD",
-          "mkt_value": 29242.23,
+          "mkt_value": 28904.71,
           "cost_basis": 17486.01,
-          "unrealized_gain": 11756.22,
-          "pct_of_sleeve": 4.48
+          "unrealized_gain": 11418.7,
+          "pct_of_sleeve": 4.47
         },
         {
           "ticker": "ADP",
-          "mkt_value": 44713.92,
+          "mkt_value": 45000.43,
           "cost_basis": 34972.26,
-          "unrealized_gain": 9741.66,
-          "pct_of_sleeve": 6.85
+          "unrealized_gain": 10028.17,
+          "pct_of_sleeve": 6.95
         },
         {
           "ticker": "ORI",
-          "mkt_value": 26582.0,
+          "mkt_value": 26828.38,
           "cost_basis": 18061.13,
-          "unrealized_gain": 8520.87,
-          "pct_of_sleeve": 4.07
+          "unrealized_gain": 8767.25,
+          "pct_of_sleeve": 4.14
         },
         {
-          "ticker": "ADI",
-          "mkt_value": 19532.85,
-          "cost_basis": 12495.89,
-          "unrealized_gain": 7036.96,
-          "pct_of_sleeve": 2.99
+          "ticker": "YOU",
+          "mkt_value": 29333.45,
+          "cost_basis": 22603.11,
+          "unrealized_gain": 6730.34,
+          "pct_of_sleeve": 4.53
         },
         {
           "ticker": "LMT",
-          "mkt_value": 31869.49,
+          "mkt_value": 31588.01,
           "cost_basis": 24952.54,
-          "unrealized_gain": 6916.95,
+          "unrealized_gain": 6635.47,
           "pct_of_sleeve": 4.88
         }
       ],
       "bottom_contributors": [
         {
           "ticker": "AVGO",
-          "mkt_value": 41669.5,
+          "mkt_value": 40637.12,
           "cost_basis": 46820.74,
-          "unrealized_gain": -5151.24,
-          "pct_of_sleeve": 6.38
+          "unrealized_gain": -6183.62,
+          "pct_of_sleeve": 6.28
         },
         {
           "ticker": "NWG",
-          "mkt_value": 19403.46,
+          "mkt_value": 19531.45,
           "cost_basis": 22411.26,
-          "unrealized_gain": -3007.8,
-          "pct_of_sleeve": 2.97
-        },
-        {
-          "ticker": "ABT",
-          "mkt_value": 25932.55,
-          "cost_basis": 28021.17,
-          "unrealized_gain": -2088.62,
-          "pct_of_sleeve": 3.97
-        },
-        {
-          "ticker": "SYK",
-          "mkt_value": 39326.07,
-          "cost_basis": 41078.91,
-          "unrealized_gain": -1752.84,
-          "pct_of_sleeve": 6.02
+          "unrealized_gain": -2879.81,
+          "pct_of_sleeve": 3.02
         },
         {
           "ticker": "QCOM",
-          "mkt_value": 30184.86,
+          "mkt_value": 28346.58,
           "cost_basis": 31100.31,
-          "unrealized_gain": -915.45,
-          "pct_of_sleeve": 4.62
+          "unrealized_gain": -2753.73,
+          "pct_of_sleeve": 4.38
+        },
+        {
+          "ticker": "SYK",
+          "mkt_value": 39272.27,
+          "cost_basis": 41078.91,
+          "unrealized_gain": -1806.64,
+          "pct_of_sleeve": 6.07
+        },
+        {
+          "ticker": "ABT",
+          "mkt_value": 26730.86,
+          "cost_basis": 28021.17,
+          "unrealized_gain": -1290.31,
+          "pct_of_sleeve": 4.13
         }
       ],
       "contribution_basis": "unrealized gain by current position since purchase"
@@ -182,7 +182,7 @@
       "data_start": "2025-07-28",
       "current_value": 111905.06,
       "returns": {
-        "week": 0.68,
+        "week": -2.12,
         "mtd": -2.12,
         "qtd": -16.75,
         "ytd": 0.12,
@@ -192,14 +192,14 @@
       "benchmarks": {
         "IUSG": {
           "returns": {
-            "week": -1.25,
+            "week": -2.8,
             "mtd": -2.8,
             "qtd": -11.48,
             "ytd": 2.6,
             "since_stewardship": 10.88
           },
           "active_return": {
-            "week": 1.93,
+            "week": 0.68,
             "mtd": 0.68,
             "qtd": -5.27,
             "ytd": -2.48,
@@ -208,14 +208,14 @@
         },
         "SPY": {
           "returns": {
-            "week": -0.66,
+            "week": -1.48,
             "mtd": -1.48,
             "qtd": -4.7,
             "ytd": 7.41,
             "since_stewardship": 15.86
           },
           "active_return": {
-            "week": 1.34,
+            "week": -0.64,
             "mtd": -0.64,
             "qtd": -12.05,
             "ytd": -7.29,
@@ -266,7 +266,7 @@
       "income": {
         "projected_annual_income": 919.43,
         "yield_on_cost": 1.61,
-        "current_yield": 1.59,
+        "current_yield": 1.63,
         "dividend_growth_yoy": 23.83,
         "received_ytd": 873.12,
         "received_qtr": 233.74,
@@ -276,75 +276,75 @@
       "top_contributors": [
         {
           "ticker": "KEYS",
-          "mkt_value": 4279.59,
+          "mkt_value": 4245.26,
           "cost_basis": 2603.69,
-          "unrealized_gain": 1675.9,
-          "pct_of_sleeve": 4.05
+          "unrealized_gain": 1641.57,
+          "pct_of_sleeve": 4.14
         },
         {
           "ticker": "FTNT",
-          "mkt_value": 2783.76,
+          "mkt_value": 2654.35,
           "cost_basis": 1181.85,
-          "unrealized_gain": 1601.91,
-          "pct_of_sleeve": 2.64
+          "unrealized_gain": 1472.5,
+          "pct_of_sleeve": 2.59
         },
         {
           "ticker": "HUT",
-          "mkt_value": 2166.16,
+          "mkt_value": 2027.4,
           "cost_basis": 705.4,
-          "unrealized_gain": 1460.76,
-          "pct_of_sleeve": 2.05
+          "unrealized_gain": 1322.0,
+          "pct_of_sleeve": 1.98
         },
         {
           "ticker": "AMD",
-          "mkt_value": 3062.81,
+          "mkt_value": 2888.36,
           "cost_basis": 1607.11,
-          "unrealized_gain": 1455.7,
-          "pct_of_sleeve": 2.9
+          "unrealized_gain": 1281.25,
+          "pct_of_sleeve": 2.82
         },
         {
           "ticker": "TSM",
-          "mkt_value": 4362.9,
+          "mkt_value": 4124.84,
           "cost_basis": 2995.01,
-          "unrealized_gain": 1367.89,
-          "pct_of_sleeve": 4.13
+          "unrealized_gain": 1129.83,
+          "pct_of_sleeve": 4.02
         }
       ],
       "bottom_contributors": [
         {
           "ticker": "HOOD",
-          "mkt_value": 4657.46,
+          "mkt_value": 4591.33,
           "cost_basis": 7173.55,
-          "unrealized_gain": -2516.09,
-          "pct_of_sleeve": 4.41
+          "unrealized_gain": -2582.22,
+          "pct_of_sleeve": 4.48
         },
         {
           "ticker": "CRDO",
-          "mkt_value": 3024.92,
+          "mkt_value": 2743.65,
           "cost_basis": 4976.82,
-          "unrealized_gain": -1951.9,
-          "pct_of_sleeve": 2.87
-        },
-        {
-          "ticker": "VST",
-          "mkt_value": 6962.63,
-          "cost_basis": 8697.57,
-          "unrealized_gain": -1734.94,
-          "pct_of_sleeve": 6.59
+          "unrealized_gain": -2233.17,
+          "pct_of_sleeve": 2.68
         },
         {
           "ticker": "NOW",
-          "mkt_value": 6581.81,
+          "mkt_value": 6439.88,
           "cost_basis": 8313.46,
-          "unrealized_gain": -1731.65,
-          "pct_of_sleeve": 6.23
+          "unrealized_gain": -1873.58,
+          "pct_of_sleeve": 6.28
         },
         {
           "ticker": "SOFI",
-          "mkt_value": 4591.79,
+          "mkt_value": 4484.1,
           "cost_basis": 6260.09,
-          "unrealized_gain": -1668.3,
-          "pct_of_sleeve": 4.35
+          "unrealized_gain": -1775.99,
+          "pct_of_sleeve": 4.37
+        },
+        {
+          "ticker": "VST",
+          "mkt_value": 6932.32,
+          "cost_basis": 8697.57,
+          "unrealized_gain": -1765.25,
+          "pct_of_sleeve": 6.76
         }
       ],
       "contribution_basis": "unrealized gain by current position since purchase"
