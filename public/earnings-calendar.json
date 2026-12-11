@@ -1104,9 +1104,9 @@
     "date": "2026-12-10",
     "hour": "amc",
     "epsEstimate": -0.0775,
-    "epsActual": null,
+    "epsActual": -0.03,
     "revenueEstimate": 332220936,
-    "revenueActual": null,
+    "revenueActual": 329410000,
     "source": "finnhub"
   },
   {
@@ -1154,9 +1154,9 @@
     "date": "2026-12-11",
     "hour": "bmo",
     "epsEstimate": -0.6018,
-    "epsActual": null,
+    "epsActual": -1.24,
     "revenueEstimate": 127631580,
-    "revenueActual": null,
+    "revenueActual": 103870000,
     "source": "finnhub"
   },
   {
@@ -1172,11 +1172,11 @@
   {
     "symbol": "PFX",
     "date": "2026-12-11",
-    "hour": "",
+    "hour": "bmo",
     "epsEstimate": 0.606,
-    "epsActual": null,
+    "epsActual": 0.11,
     "revenueEstimate": 5858000,
-    "revenueActual": null,
+    "revenueActual": 6030000,
     "source": "finnhub"
   },
   {
