@@ -904,9 +904,9 @@
     "date": "2026-12-10",
     "hour": "amc",
     "epsEstimate": 5.0201,
-    "epsActual": null,
+    "epsActual": 4.93,
     "revenueEstimate": 75976096176,
-    "revenueActual": null,
+    "revenueActual": 75767000000,
     "source": "finnhub"
   },
   {
@@ -984,9 +984,9 @@
     "date": "2026-12-10",
     "hour": "amc",
     "epsEstimate": -0.0332,
-    "epsActual": null,
+    "epsActual": 0.01,
     "revenueEstimate": 51037485,
-    "revenueActual": null,
+    "revenueActual": 48380000,
     "source": "finnhub"
   },
   {
@@ -1034,9 +1034,9 @@
     "date": "2026-12-10",
     "hour": "amc",
     "epsEstimate": 0.1714,
-    "epsActual": null,
+    "epsActual": 0.19,
     "revenueEstimate": 45602772,
-    "revenueActual": null,
+    "revenueActual": 47520000,
     "source": "finnhub"
   },
   {
@@ -1052,11 +1052,11 @@
   {
     "symbol": "NX",
     "date": "2026-12-10",
-    "hour": "",
+    "hour": "amc",
     "epsEstimate": 0.7519,
-    "epsActual": null,
+    "epsActual": 0.82,
     "revenueEstimate": 512943605,
-    "revenueActual": null,
+    "revenueActual": 512520000,
     "source": "finnhub"
   },
   {
@@ -1064,9 +1064,9 @@
     "date": "2026-12-10",
     "hour": "amc",
     "epsEstimate": -0.0262,
-    "epsActual": null,
+    "epsActual": 0.01,
     "revenueEstimate": 107399469,
-    "revenueActual": null,
+    "revenueActual": 107070000,
     "source": "finnhub"
   },
   {
@@ -1772,7 +1772,7 @@
   {
     "symbol": "ACN",
     "date": "2026-12-17",
-    "hour": "",
+    "hour": "bmo",
     "epsEstimate": 3.9896,
     "epsActual": null,
     "revenueEstimate": 19577876107,
@@ -1782,7 +1782,7 @@
   {
     "symbol": "AVO",
     "date": "2026-12-17",
-    "hour": "",
+    "hour": "amc",
     "epsEstimate": 0.3257,
     "epsActual": null,
     "revenueEstimate": 438971250,
@@ -1832,7 +1832,7 @@
   {
     "symbol": "CTAS",
     "date": "2026-12-17",
-    "hour": "",
+    "hour": "bmo",
     "epsEstimate": 1.393,
     "epsActual": null,
     "revenueEstimate": 3089232863,
@@ -1882,7 +1882,7 @@
   {
     "symbol": "FDS",
     "date": "2026-12-17",
-    "hour": "",
+    "hour": "bmo",
     "epsEstimate": 5.0447,
     "epsActual": null,
     "revenueEstimate": 649545604,
@@ -1892,7 +1892,7 @@
   {
     "symbol": "IA",
     "date": "2026-12-17",
-    "hour": "",
+    "hour": "bmo",
     "epsEstimate": 0.2747,
     "epsActual": null,
     "revenueEstimate": 29603230,
@@ -1912,7 +1912,7 @@
   {
     "symbol": "KMX",
     "date": "2026-12-17",
-    "hour": "",
+    "hour": "bmo",
     "epsEstimate": 0.4653,
     "epsActual": null,
     "revenueEstimate": 6679597710,
@@ -1992,7 +1992,7 @@
   {
     "symbol": "SCHL",
     "date": "2026-12-17",
-    "hour": "",
+    "hour": "amc",
     "epsEstimate": 3.5904,
     "epsActual": null,
     "revenueEstimate": 571263750,
