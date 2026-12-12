@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T04:27:12Z",
+  "generated_at": "2026-12-12T04:15:17Z",
   "universe_count": 52,
   "universe": [
     "AVGO",
@@ -118,9 +118,9 @@
   "holdings": {
     "AVGO": {
       "sleeve": "Dividend",
-      "price": 322.19,
-      "pct_change": 1.98,
-      "prev_close": 316.4,
+      "price": 351.84,
+      "pct_change": 8.63,
+      "prev_close": 322.67,
       "quote_source": "alpaca",
       "recommendation": {
         "period": "2026-12-01",
@@ -148,9 +148,9 @@
     },
     "SSNC": {
       "sleeve": "Dividend",
-      "price": 76.68,
-      "pct_change": -1.29,
-      "prev_close": 77.68,
+      "price": 75.695,
+      "pct_change": -1.28,
+      "prev_close": 76.68,
       "quote_source": "alpaca",
       "recommendation": {
         "period": "2026-12-01",
@@ -172,9 +172,9 @@
     },
     "ADP": {
       "sleeve": "Dividend",
-      "price": 316.42,
-      "pct_change": -1.71,
-      "prev_close": 321.91,
+      "price": 311.28,
+      "pct_change": -1.62,
+      "prev_close": 316.42,
       "quote_source": "alpaca",
       "recommendation": {
         "period": "2026-12-01",
@@ -196,9 +196,9 @@
     },
     "SPGI": {
       "sleeve": "Dividend",
-      "price": 460.76,
-      "pct_change": -3.0,
-      "prev_close": 475.03,
+      "price": 459.94,
+      "pct_change": -0.18,
+      "prev_close": 460.76,
       "quote_source": "alpaca",
       "recommendation": {
         "period": "2026-12-01",
@@ -220,9 +220,9 @@
     },
     "CEG": {
       "sleeve": "Dividend",
-      "price": 233.25,
-      "pct_change": -3.73,
-      "prev_close": 242.28,
+      "price": 225.9,
+      "pct_change": -3.15,
+      "prev_close": 233.25,
       "quote_source": "alpaca",
       "recommendation": {
         "period": "2026-12-01",
@@ -244,9 +244,9 @@
     },
     "TEL": {
       "sleeve": "Dividend",
-      "price": 198.98,
-      "pct_change": -5.26,
-      "prev_close": 210.02,
+      "price": 206.2,
+      "pct_change": 3.63,
+      "prev_close": 198.98,
       "quote_source": "alpaca",
       "recommendation": {
         "period": "2026-12-01",
@@ -268,9 +268,9 @@
     },
     "WM": {
       "sleeve": "Dividend",
-      "price": 242.19,
-      "pct_change": -0.81,
-      "prev_close": 244.16,
+      "price": 240.515,
+      "pct_change": -0.69,
+      "prev_close": 242.19,
       "quote_source": "alpaca",
       "recommendation": {
         "period": "2026-12-01",
@@ -292,9 +292,9 @@
     },
     "SYK": {
       "sleeve": "Dividend",
-      "price": 294.995,
-      "pct_change": -3.54,
-      "prev_close": 305.81,
+      "price": 300.665,
+      "pct_change": 1.92,
+      "prev_close": 294.995,
       "quote_source": "alpaca",
       "recommendation": {
         "period": "2026-12-01",
@@ -316,9 +316,9 @@
     },
     "QCOM": {
       "sleeve": "Dividend",
-      "price": 151.93,
-      "pct_change": -5.6,
-      "prev_close": 160.95,
+      "price": 155.705,
+      "pct_change": 2.48,
+      "prev_close": 151.93,
       "quote_source": "alpaca",
       "recommendation": {
         "period": "2026-12-01",
@@ -340,9 +340,9 @@
     },
     "LMT": {
       "sleeve": "Dividend",
-      "price": 618.63,
-      "pct_change": -0.51,
-      "prev_close": 621.82,
+      "price": 610.21,
+      "pct_change": -1.36,
+      "prev_close": 618.63,
       "quote_source": "alpaca",
       "recommendation": {
         "period": "2026-12-01",
@@ -364,9 +364,9 @@
     },
     "CL": {
       "sleeve": "Dividend",
-      "price": 98.17,
-      "pct_change": -1.3,
-      "prev_close": 99.46,
+      "price": 96.59,
+      "pct_change": -1.61,
+      "prev_close": 98.17,
       "quote_source": "alpaca",
       "recommendation": {
         "period": "2026-12-01",
@@ -388,9 +388,9 @@
     },
     "GD": {
       "sleeve": "Dividend",
-      "price": 376.66,
-      "pct_change": -0.67,
-      "prev_close": 379.185,
+      "price": 372.105,
+      "pct_change": -1.21,
+      "prev_close": 376.66,
       "quote_source": "alpaca",
       "recommendation": {
         "period": "2026-12-01",
@@ -412,9 +412,9 @@
     },
     "ORI": {
       "sleeve": "Dividend",
-      "price": 38.56,
-      "pct_change": -2.11,
-      "prev_close": 39.39,
+      "price": 37.86,
+      "pct_change": -1.82,
+      "prev_close": 38.56,
       "quote_source": "alpaca",
       "recommendation": {
         "period": "2026-12-01",
@@ -436,9 +436,9 @@
     },
     "ABT": {
       "sleeve": "Dividend",
-      "price": 103.15,
-      "pct_change": -1.85,
-      "prev_close": 105.09,
+      "price": 104.1,
+      "pct_change": 0.92,
+      "prev_close": 103.15,
       "quote_source": "alpaca",
       "recommendation": {
         "period": "2026-12-01",
@@ -460,9 +460,9 @@
     },
     "NWG": {
       "sleeve": "Dividend",
-      "price": 14.92,
-      "pct_change": -3.9,
-      "prev_close": 15.525,
+      "price": 14.9,
+      "pct_change": -0.13,
+      "prev_close": 14.92,
       "quote_source": "alpaca",
       "recommendation": {
         "period": "2026-12-01",
@@ -484,9 +484,9 @@
     },
     "LRCX": {
       "sleeve": "Dividend",
-      "price": 177.895,
-      "pct_change": -7.22,
-      "prev_close": 191.745,
+      "price": 182.12,
+      "pct_change": 2.37,
+      "prev_close": 177.895,
       "quote_source": "alpaca",
       "recommendation": {
         "period": "2026-12-01",
@@ -508,9 +508,9 @@
     },
     "ADI": {
       "sleeve": "Dividend",
-      "price": 328.61,
-      "pct_change": -5.12,
-      "prev_close": 345.545,
+      "price": 338.55,
+      "pct_change": 3.26,
+      "prev_close": 327.85,
       "quote_source": "alpaca",
       "recommendation": {
         "period": "2026-12-01",
@@ -532,9 +532,9 @@
     },
     "CAT": {
       "sleeve": "Dividend",
-      "price": 530.1,
-      "pct_change": -7.76,
-      "prev_close": 574.7,
+      "price": 530.025,
+      "pct_change": -0.01,
+      "prev_close": 530.1,
       "quote_source": "alpaca",
       "recommendation": {
         "period": "2026-12-01",
@@ -556,9 +556,9 @@
     },
     "YOU": {
       "sleeve": "Dividend",
-      "price": 54.97,
-      "pct_change": -0.81,
-      "prev_close": 55.42,
+      "price": 53.12,
+      "pct_change": -3.37,
+      "prev_close": 54.97,
       "quote_source": "alpaca",
       "recommendation": {
         "period": "2026-12-01",
@@ -580,9 +580,9 @@
     },
     "GPC": {
       "sleeve": "Dividend",
-      "price": 123.38,
-      "pct_change": -2.59,
-      "prev_close": 126.66,
+      "price": 121.92,
+      "pct_change": -1.18,
+      "prev_close": 123.38,
       "quote_source": "alpaca",
       "recommendation": {
         "period": "2026-12-01",
@@ -604,9 +604,9 @@
     },
     "STLD": {
       "sleeve": "Dividend",
-      "price": 212.77,
-      "pct_change": -5.46,
-      "prev_close": 225.07,
+      "price": 208.83,
+      "pct_change": -1.85,
+      "prev_close": 212.77,
       "quote_source": "alpaca",
       "recommendation": {
         "period": "2026-12-01",
@@ -628,9 +628,9 @@
     },
     "NTR": {
       "sleeve": "Dividend",
-      "price": 66.19,
-      "pct_change": -1.35,
-      "prev_close": 67.095,
+      "price": 64.36,
+      "pct_change": -2.76,
+      "prev_close": 66.19,
       "quote_source": "alpaca",
       "recommendation": {
         "period": "2026-12-01",
@@ -652,9 +652,9 @@
     },
     "FAST": {
       "sleeve": "Dividend",
-      "price": 51.7,
-      "pct_change": -3.27,
-      "prev_close": 53.445,
+      "price": 52.41,
+      "pct_change": 1.37,
+      "prev_close": 51.7,
       "quote_source": "alpaca",
       "recommendation": {
         "period": "2026-12-01",
@@ -676,9 +676,9 @@
     },
     "DGX": {
       "sleeve": "Dividend",
-      "price": 265.575,
-      "pct_change": -1.62,
-      "prev_close": 269.94,
+      "price": 264.57,
+      "pct_change": -0.38,
+      "prev_close": 265.575,
       "quote_source": "alpaca",
       "recommendation": {
         "period": "2026-12-01",
@@ -700,9 +700,9 @@
     },
     "ATO": {
       "sleeve": "Dividend",
-      "price": 168.09,
-      "pct_change": -0.95,
-      "prev_close": 169.71,
+      "price": 164.57,
+      "pct_change": -2.09,
+      "prev_close": 168.09,
       "quote_source": "alpaca",
       "recommendation": {
         "period": "2026-12-01",
@@ -724,9 +724,9 @@
     },
     "NOW": {
       "sleeve": "Growth",
-      "price": 79.95,
-      "pct_change": -4.8,
-      "prev_close": 83.98,
+      "price": 75.545,
+      "pct_change": -5.51,
+      "prev_close": 79.95,
       "quote_source": "alpaca",
       "recommendation": {
         "period": "2026-12-01",
@@ -748,9 +748,9 @@
     },
     "NVDA": {
       "sleeve": "Growth",
-      "price": 125.37,
-      "pct_change": -5.61,
-      "prev_close": 132.89,
+      "price": 127.97,
+      "pct_change": 1.55,
+      "prev_close": 125.44,
       "quote_source": "alpaca",
       "recommendation": {
         "period": "2026-12-01",
@@ -772,9 +772,9 @@
     },
     "FCX": {
       "sleeve": "Growth",
-      "price": 51.355,
-      "pct_change": -4.7,
-      "prev_close": 53.89,
+      "price": 51.035,
+      "pct_change": -0.62,
+      "prev_close": 51.355,
       "quote_source": "alpaca",
       "recommendation": {
         "period": "2026-12-01",
@@ -796,9 +796,9 @@
     },
     "VST": {
       "sleeve": "Growth",
-      "price": 131.64,
-      "pct_change": -3.92,
-      "prev_close": 137.005,
+      "price": 125.49,
+      "pct_change": -4.67,
+      "prev_close": 131.64,
       "quote_source": "alpaca",
       "recommendation": {
         "period": "2026-12-01",
@@ -820,9 +820,9 @@
     },
     "HOOD": {
       "sleeve": "Growth",
-      "price": 68.1,
-      "pct_change": -6.98,
-      "prev_close": 74.38,
+      "price": 67.47,
+      "pct_change": -3.04,
+      "prev_close": 69.19,
       "quote_source": "alpaca",
       "recommendation": {
         "period": "2026-12-01",
@@ -844,9 +844,9 @@
     },
     "AEM": {
       "sleeve": "Growth",
-      "price": 172.48,
-      "pct_change": -6.86,
-      "prev_close": 185.18,
+      "price": 173.775,
+      "pct_change": 0.75,
+      "prev_close": 172.48,
       "quote_source": "alpaca",
       "recommendation": {
         "period": "2026-12-01",
@@ -868,9 +868,9 @@
     },
     "CRDO": {
       "sleeve": "Growth",
-      "price": 86.88,
-      "pct_change": -7.92,
-      "prev_close": 94.17,
+      "price": 88.31,
+      "pct_change": 1.85,
+      "prev_close": 86.71,
       "quote_source": "alpaca",
       "recommendation": {
         "period": "2026-12-01",
@@ -892,9 +892,9 @@
     },
     "SOFI": {
       "sleeve": "Growth",
-      "price": 12.655,
-      "pct_change": -4.99,
-      "prev_close": 13.32,
+      "price": 12.74,
+      "pct_change": 0.67,
+      "prev_close": 12.655,
       "quote_source": "alpaca",
       "recommendation": {
         "period": "2026-12-01",
@@ -916,9 +916,9 @@
     },
     "MRVL": {
       "sleeve": "Growth",
-      "price": 145.18,
-      "pct_change": -5.67,
-      "prev_close": 153.9,
+      "price": 149.06,
+      "pct_change": 2.67,
+      "prev_close": 145.18,
       "quote_source": "alpaca",
       "recommendation": {
         "period": "2026-12-01",
@@ -940,9 +940,9 @@
     },
     "TSM": {
       "sleeve": "Growth",
-      "price": 324.3,
-      "pct_change": -4.99,
-      "prev_close": 341.33,
+      "price": 330.76,
+      "pct_change": 1.97,
+      "prev_close": 324.3,
       "quote_source": "alpaca",
       "recommendation": {
         "period": "2026-12-01",
@@ -964,9 +964,9 @@
     },
     "KEYS": {
       "sleeve": "Growth",
-      "price": 287.64,
-      "pct_change": -4.35,
-      "prev_close": 300.715,
+      "price": 296.04,
+      "pct_change": 2.92,
+      "prev_close": 287.64,
       "quote_source": "alpaca",
       "recommendation": {
         "period": "2026-12-01",
@@ -988,9 +988,9 @@
     },
     "NXPI": {
       "sleeve": "Growth",
-      "price": 251.5,
-      "pct_change": -4.03,
-      "prev_close": 262.07,
+      "price": 252.07,
+      "pct_change": 0.23,
+      "prev_close": 251.5,
       "quote_source": "alpaca",
       "recommendation": {
         "period": "2026-12-01",
@@ -1012,9 +1012,9 @@
     },
     "HRMY": {
       "sleeve": "Growth",
-      "price": 34.19,
-      "pct_change": -3.25,
-      "prev_close": 35.34,
+      "price": 34.375,
+      "pct_change": 0.54,
+      "prev_close": 34.19,
       "quote_source": "alpaca",
       "recommendation": {
         "period": "2026-12-01",
@@ -1036,9 +1036,9 @@
     },
     "ATAT": {
       "sleeve": "Growth",
-      "price": 40.79,
-      "pct_change": 0.98,
-      "prev_close": 40.395,
+      "price": 41.855,
+      "pct_change": 2.61,
+      "prev_close": 40.79,
       "quote_source": "alpaca",
       "recommendation": {
         "period": "2026-12-01",
@@ -1060,9 +1060,9 @@
     },
     "GNRC": {
       "sleeve": "Growth",
-      "price": 203.3,
-      "pct_change": -8.35,
-      "prev_close": 221.815,
+      "price": 205.45,
+      "pct_change": 1.06,
+      "prev_close": 203.3,
       "quote_source": "alpaca",
       "recommendation": {
         "period": "2026-12-01",
@@ -1084,9 +1084,9 @@
     },
     "VRT": {
       "sleeve": "Growth",
-      "price": 170.45,
-      "pct_change": -7.92,
-      "prev_close": 185.11,
+      "price": 172.26,
+      "pct_change": 1.06,
+      "prev_close": 170.45,
       "quote_source": "alpaca",
       "recommendation": {
         "period": "2026-12-01",
@@ -1108,9 +1108,9 @@
     },
     "YMM": {
       "sleeve": "Growth",
-      "price": 9.215,
-      "pct_change": -2.64,
-      "prev_close": 9.465,
+      "price": 9.53,
+      "pct_change": 3.42,
+      "prev_close": 9.215,
       "quote_source": "alpaca",
       "recommendation": {
         "period": "2026-12-01",
@@ -1132,9 +1132,9 @@
     },
     "AMD": {
       "sleeve": "Growth",
-      "price": 406.57,
-      "pct_change": -6.97,
-      "prev_close": 437.94,
+      "price": 420.17,
+      "pct_change": 3.13,
+      "prev_close": 407.43,
       "quote_source": "alpaca",
       "recommendation": {
         "period": "2026-12-01",
@@ -1156,9 +1156,9 @@
     },
     "FTNT": {
       "sleeve": "Growth",
-      "price": 171.39,
-      "pct_change": -2.5,
-      "prev_close": 175.78,
+      "price": 173.06,
+      "pct_change": 0.97,
+      "prev_close": 171.39,
       "quote_source": "alpaca",
       "recommendation": {
         "period": "2026-12-01",
@@ -1180,9 +1180,9 @@
     },
     "HUT": {
       "sleeve": "Growth",
-      "price": 59.2,
-      "pct_change": -5.3,
-      "prev_close": 62.515,
+      "price": 55.97,
+      "pct_change": -5.46,
+      "prev_close": 59.2,
       "quote_source": "alpaca",
       "recommendation": {
         "period": "2025-01-01",
@@ -1204,9 +1204,9 @@
     },
     "CVX": {
       "sleeve": "Growth",
-      "price": 210.055,
-      "pct_change": -1.06,
-      "prev_close": 212.3,
+      "price": 198.48,
+      "pct_change": -5.51,
+      "prev_close": 210.055,
       "quote_source": "alpaca",
       "recommendation": {
         "period": "2026-12-01",
@@ -1228,9 +1228,9 @@
     },
     "CNX": {
       "sleeve": "Growth",
-      "price": 35.11,
-      "pct_change": -2.4,
-      "prev_close": 35.975,
+      "price": 33.46,
+      "pct_change": -4.7,
+      "prev_close": 35.11,
       "quote_source": "alpaca",
       "recommendation": {
         "period": "2026-12-01",
@@ -1252,9 +1252,9 @@
     },
     "OKE": {
       "sleeve": "Growth",
-      "price": 92.15,
-      "pct_change": -1.13,
-      "prev_close": 93.2,
+      "price": 87.205,
+      "pct_change": -5.37,
+      "prev_close": 92.15,
       "quote_source": "alpaca",
       "recommendation": {
         "period": "2026-12-01",
@@ -1276,9 +1276,9 @@
     },
     "PGY": {
       "sleeve": "Growth",
-      "price": 14.71,
-      "pct_change": -5.0,
-      "prev_close": 15.485,
+      "price": 14.83,
+      "pct_change": 0.82,
+      "prev_close": 14.71,
       "quote_source": "alpaca",
       "recommendation": {
         "period": "2026-12-01",
@@ -1300,9 +1300,9 @@
     },
     "SYF": {
       "sleeve": "Growth",
-      "price": 63.33,
-      "pct_change": -3.64,
-      "prev_close": 65.72,
+      "price": 62.475,
+      "pct_change": -1.35,
+      "prev_close": 63.33,
       "quote_source": "alpaca",
       "recommendation": {
         "period": "2026-12-01",
@@ -1324,18 +1324,18 @@
     },
     "IBIT": {
       "sleeve": "Digital",
-      "price": 26.76,
-      "pct_change": -5.71,
-      "prev_close": 28.37,
+      "price": 26.32,
+      "pct_change": -1.76,
+      "prev_close": 26.75,
       "quote_source": "alpaca",
       "recommendation": null,
       "earnings": null
     },
     "ETHA": {
       "sleeve": "Digital",
-      "price": 33.115,
-      "pct_change": -2.6,
-      "prev_close": 34,
+      "price": 32.64,
+      "pct_change": -2.01,
+      "prev_close": 33.115,
       "quote_source": "alpaca",
       "recommendation": null,
       "earnings": null
@@ -1343,15 +1343,15 @@
   },
   "index_refs": {
     "SPY": {
-      "price": 702.44,
-      "pct_change": -2.92,
-      "prev_close": 724.61,
+      "price": 705.85,
+      "pct_change": 0.27,
+      "prev_close": 703.47,
       "quote_source": "alpaca"
     },
     "QQQ": {
-      "price": 632.55,
-      "pct_change": -3.27,
-      "prev_close": 653.61,
+      "price": 641.28,
+      "pct_change": 1.26,
+      "prev_close": 632.21,
       "quote_source": "alpaca"
     }
   },
