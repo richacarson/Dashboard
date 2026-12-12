@@ -2012,7 +2012,7 @@
   {
     "symbol": "CCL",
     "date": "2026-12-18",
-    "hour": "amc",
+    "hour": "bmo",
     "epsEstimate": 0.2214,
     "epsActual": null,
     "revenueEstimate": 6457063320,
@@ -2022,7 +2022,7 @@
   {
     "symbol": "DRI",
     "date": "2026-12-18",
-    "hour": "",
+    "hour": "bmo",
     "epsEstimate": 2.2831,
     "epsActual": null,
     "revenueEstimate": 3304317010,
@@ -2042,7 +2042,7 @@
   {
     "symbol": "WGO",
     "date": "2026-12-18",
-    "hour": "",
+    "hour": "bmo",
     "epsEstimate": 0.3373,
     "epsActual": null,
     "revenueEstimate": 651886532,
