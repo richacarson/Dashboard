@@ -1,54 +1,54 @@
 {
- "generated": "2026-12-06T11:18:09.209920+00:00",
+ "generated": "2026-12-13T16:57:15.074403+00:00",
  "source": "FMP \u2014 median constituent TTM net income growth (aggregate published alongside)",
- "cohort": 483,
+ "cohort": 485,
  "constituents": 503,
  "chgQoQ": 3.87,
- "aggChgQoQ": 6.15,
+ "aggChgQoQ": 6.06,
  "series": [
   {
-   "asof": "2024-12-08",
-   "ttmNetIncome": 1904199404098,
+   "asof": "2024-12-15",
+   "ttmNetIncome": 1907807804098,
    "medianGrowthPct": null
   },
   {
-   "asof": "2025-03-09",
-   "ttmNetIncome": 2008879352699,
-   "medianGrowthPct": 2.71
+   "asof": "2025-03-16",
+   "ttmNetIncome": 2002496418699,
+   "medianGrowthPct": 2.5
   },
   {
-   "asof": "2025-06-08",
-   "ttmNetIncome": 2060955828999,
-   "medianGrowthPct": 1.28
+   "asof": "2025-06-15",
+   "ttmNetIncome": 2054810852999,
+   "medianGrowthPct": 1.23
   },
   {
-   "asof": "2025-09-07",
-   "ttmNetIncome": 2106359229000,
+   "asof": "2025-09-14",
+   "ttmNetIncome": 2097351962000,
    "medianGrowthPct": 1.99
   },
   {
-   "asof": "2025-12-07",
-   "ttmNetIncome": 2214430773000,
+   "asof": "2025-12-14",
+   "ttmNetIncome": 2201189078000,
    "medianGrowthPct": 2.95
   },
   {
-   "asof": "2026-03-08",
-   "ttmNetIncome": 2278016446000,
-   "medianGrowthPct": 1.53
+   "asof": "2026-03-15",
+   "ttmNetIncome": 2258309420000,
+   "medianGrowthPct": 1.48
   },
   {
-   "asof": "2026-06-07",
-   "ttmNetIncome": 2503940945000,
-   "medianGrowthPct": 3.4
+   "asof": "2026-06-14",
+   "ttmNetIncome": 2487445728999,
+   "medianGrowthPct": 3.42
   },
   {
-   "asof": "2026-09-06",
-   "ttmNetIncome": 2898139973000,
-   "medianGrowthPct": 3.83
+   "asof": "2026-09-13",
+   "ttmNetIncome": 2881368939999,
+   "medianGrowthPct": 3.89
   },
   {
-   "asof": "2026-12-06",
-   "ttmNetIncome": 3076367705000,
+   "asof": "2026-12-13",
+   "ttmNetIncome": 3055928233999,
    "medianGrowthPct": 3.87
   }
  ]
