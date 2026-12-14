@@ -1323,5 +1323,25 @@
     "ticker": "TSM",
     "ex_date": "2026-12-10",
     "dps": 1.06
+  },
+  {
+    "ticker": "CB",
+    "ex_date": "2026-12-11",
+    "dps": 1.02
+  },
+  {
+    "ticker": "CME",
+    "ex_date": "2026-12-11",
+    "dps": 1.3
+  },
+  {
+    "ticker": "GRMN",
+    "ex_date": "2026-12-11",
+    "dps": 1.05
+  },
+  {
+    "ticker": "WMT",
+    "ex_date": "2026-12-11",
+    "dps": 0.248
   }
 ]
