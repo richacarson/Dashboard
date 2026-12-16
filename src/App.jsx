@@ -4672,11 +4672,22 @@ Instructions:
     const q = macroQuotes[m.sym];
     return { v: q?.p ?? null, chg: (q?.p && q.pc > 0) ? ((q.p - q.pc) / q.pc) * 100 : null };
   };
-  const bmChg = s => { const p = bmTrPrice(s), b = bmBars[s]; return (p && b?.pc) ? ((p - b.pc) / b.pc) * 100 : null; };
+  // Day change stays on the RAW basis: raw live price over the raw previous close,
+  // exactly like chg() above and like every external quote page. bmTrPrice is NOT
+  // used here. It restates the price onto the stored series' total-return basis
+  // for period math (YTD, charts, risk) by grossing it up for dividends that went
+  // ex after the series was built — measuring that restated price against the raw
+  // previous close counts the dividend twice, because the ex-date close already
+  // fell by the dividend amount. On 16 Dec 2026, the morning after DVY went ex
+  // $1.99187, this printed +0.96% for a benchmark the tape had at -0.41%, and the
+  // sleeve spreads built on it were off by the same ~1.4 points. Period returns
+  // still go through bmTrPrice untouched; only the one-day figure changes basis.
+  const bmRawPrice = s => (bmQuotes[s] || quotesRef.current?.[s])?.p ?? null;
+  const bmChg = s => { const p = bmRawPrice(s), b = bmBars[s]; return (p && b?.pc) ? ((p - b.pc) / b.pc) * 100 : null; };
   // Same number as bmChg, but reading through the refs first so the spread tracks the
   // live quote instead of waiting on the 1Hz state sync.
   const bmDayChg = s => {
-    const p = bmTrPrice(s);
+    const p = bmRawPrice(s);
     const b = bmBars[s] || barsRef.current?.[s];
     return (p && b?.pc) ? ((p - b.pc) / b.pc) * 100 : null;
   };
