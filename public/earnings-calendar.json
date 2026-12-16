@@ -434,9 +434,9 @@
     "date": "2026-12-16",
     "hour": "bmo",
     "epsEstimate": 1.2575,
-    "epsActual": null,
+    "epsActual": 1.34,
     "revenueEstimate": 2394401071,
-    "revenueActual": null,
+    "revenueActual": 2427800000,
     "source": "finnhub"
   },
   {
@@ -464,9 +464,9 @@
     "date": "2026-12-16",
     "hour": "bmo",
     "epsEstimate": 4.0907,
-    "epsActual": null,
+    "epsActual": 4.96,
     "revenueEstimate": 11029594910,
-    "revenueActual": null,
+    "revenueActual": 12546000000,
     "source": "finnhub"
   },
   {
@@ -552,11 +552,11 @@
   {
     "symbol": "TOUR",
     "date": "2026-12-16",
-    "hour": "",
+    "hour": "bmo",
     "epsEstimate": null,
-    "epsActual": null,
+    "epsActual": 1.208196,
     "revenueEstimate": null,
-    "revenueActual": null,
+    "revenueActual": 211635666,
     "source": "finnhub"
   },
   {
