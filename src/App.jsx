@@ -2637,14 +2637,21 @@ Instructions:
       // benchmark, so every sleeve can be read on one common market yardstick.
       const spySeries = bmMaps.SPY ? bmSeriesFor("SPY") : null;
       const corrSpyOf = (s) => spySeries ? activeRisk(s, spySeries, ppy).corr : null;
+      // Capture against the S&P 500 as well, on the same dates and at the
+      // same frequency, so every sleeve can also be read against the broad
+      // market and not only against its own yardstick. Skipped when SPY is
+      // already the capture benchmark (the combined allocations), where the
+      // primary capture columns are the SPY ones.
+      const capSpyOf = (s) => (spySeries && capSym !== "SPY") ? captureRatios(s, spySeries) : null;
+      const withSpyCap = (r, s) => { const c = capSpyOf(s); return c ? { ...r, upSpy: c.up, downSpy: c.down } : r; };
 
       const rows = [];
       const own = computeRisk(ser, capSeries, ppy);
-      if (own) rows.push({ name: perfSleeveLabel(k), color: C.accent, isSelf: true, ...own, corrSpy: corrSpyOf(ser) });
+      if (own) rows.push(withSpyCap({ name: perfSleeveLabel(k), color: C.accent, isSelf: true, ...own, corrSpy: corrSpyOf(ser) }, ser));
       for (const sym of syms) {
         const bs = bmSeriesFor(sym);
         const r = computeRisk(bs, capSeries, ppy);
-        if (r) rows.push({ name: sym, color: BM_COLORS[sym] || C.t3, isCaptureBm: sym === capSym, ...r, corrSpy: corrSpyOf(bs) });
+        if (r) rows.push(withSpyCap({ name: sym, color: BM_COLORS[sym] || C.t3, isCaptureBm: sym === capSym, ...r, corrSpy: corrSpyOf(bs) }, bs));
       }
       return rows.length ? { ...per, from: ser[0].date, to: ser[ser.length - 1].date, n: ser.length, rows } : null;
     }).filter(Boolean);
@@ -14218,7 +14225,7 @@ Instructions:
                       <div style={{ display: "flex", alignItems: "baseline", gap: 8, flexWrap: "wrap", marginBottom: 12 }}>
                         <div style={{ fontSize: 15, fontWeight: 800, color: C.t1 }}>Risk statistics</div>
                         <div style={{ fontSize: 11, color: C.t4 }}>
-                          capture vs {sleeveRisk.capSym} total return
+                          capture vs {sleeveRisk.capSym} total return{sleeveRisk.capSym !== "SPY" ? " · also vs S&P 500" : ""}
                           {sleeveRisk.isLive && <span style={{ color: C.up, fontWeight: 700 }}> · LIVE</span>}
                         </div>
                       </div>
@@ -14240,7 +14247,7 @@ Instructions:
                               <table style={{ width: "100%", borderCollapse: "separate", borderSpacing: 0, fontVariantNumeric: "tabular-nums" }}>
                                 <thead>
                                   <tr>
-                                    {["", "Return", "Sortino", isDesktop ? "Info ratio" : "IR", isDesktop ? `Corr to ${sleeveRisk.capSym}` : `Corr ${sleeveRisk.capSym}`, ...(sleeveRisk.capSym !== "SPY" ? [isDesktop ? "Corr to S&P" : "Corr SPY"] : []), "Max DD", isDesktop ? "Up capture" : "Up", isDesktop ? "Down capture" : "Down"].map((h, i) => (
+                                    {["", "Return", "Sortino", isDesktop ? "Info ratio" : "IR", isDesktop ? `Corr to ${sleeveRisk.capSym}` : `Corr ${sleeveRisk.capSym}`, ...(sleeveRisk.capSym !== "SPY" ? [isDesktop ? "Corr to S&P" : "Corr SPY"] : []), "Max DD", isDesktop ? "Up capture" : "Up", isDesktop ? "Down capture" : "Down", ...(sleeveRisk.capSym !== "SPY" ? [isDesktop ? "Up capture vs SPY" : "Up SPY", isDesktop ? "Down capture vs SPY" : "Down SPY"] : [])].map((h, i) => (
                                       <th key={h || i} style={{ textAlign: i === 0 ? "left" : "right", padding: isDesktop ? "6px 10px" : "6px 7px", fontSize: 9.5, fontWeight: 700,
                                         letterSpacing: 1, textTransform: "uppercase", color: C.t4, borderBottom: `1px solid ${C.border}`, whiteSpace: "nowrap",
                                         ...(i === 0 ? { position: "sticky", left: 0, zIndex: 2, background: C.card } : {}) }}>{h}</th>
@@ -14266,6 +14273,8 @@ Instructions:
                                       <td style={{ padding: "8px 10px", textAlign: "right", borderBottom: `1px solid ${C.border}`, fontSize: 12.5, fontWeight: 700, color: C.dn }}>{r.maxDD == null ? "—" : `${r.maxDD.toFixed(1)}%`}</td>
                                       <td style={{ padding: "8px 10px", textAlign: "right", borderBottom: `1px solid ${C.border}`, fontSize: 12.5, color: thin ? C.t3 : C.t1 }}>{r.up?.value == null ? "—" : `${r.up.value.toFixed(0)}%`}</td>
                                       <td style={{ padding: "8px 10px", textAlign: "right", borderBottom: `1px solid ${C.border}`, fontSize: 12.5, color: thin ? C.t3 : C.t1 }}>{r.down?.value == null ? "—" : `${r.down.value.toFixed(0)}%`}</td>
+                                      {sleeveRisk.capSym !== "SPY" && <td style={{ padding: "8px 10px", textAlign: "right", borderBottom: `1px solid ${C.border}`, fontSize: 12.5, color: thin ? C.t3 : C.t1 }}>{r.upSpy?.value == null ? "—" : `${r.upSpy.value.toFixed(0)}%`}</td>}
+                                      {sleeveRisk.capSym !== "SPY" && <td style={{ padding: "8px 10px", textAlign: "right", borderBottom: `1px solid ${C.border}`, fontSize: 12.5, color: thin ? C.t3 : C.t1 }}>{r.downSpy?.value == null ? "—" : `${r.downSpy.value.toFixed(0)}%`}</td>}
                                     </tr>
                                   ))}
                                 </tbody>
@@ -14290,6 +14299,7 @@ Instructions:
                             deviation averaged over every period rather than only losing ones. Capture is geometric, against {cap} total
                             return — the sleeve's own benchmark — so {cap} reads 100/100 by construction and the other row is read
                             relative to it. Above 100 up and below 100 down is the desirable pair.
+                            {cap !== "SPY" && " The two vs SPY columns run the same geometric capture against SPY total return, so every row can also be read against the broad market."}
                             {allDaily
                               ? " Capture is sampled daily rather than the usual monthly: this history is too short for monthly capture to mean anything."
                               : " This book was priced monthly before daily pricing began, so the early years are measured monthly rather than discarded, and the stewardship period daily. Both statistics depend on sampling frequency, so read each table on its own rather than comparing the two directly."}
