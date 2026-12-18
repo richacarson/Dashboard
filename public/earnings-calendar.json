@@ -814,9 +814,9 @@
     "date": "2026-12-18",
     "hour": "bmo",
     "epsEstimate": 0.224,
-    "epsActual": null,
+    "epsActual": 0.24,
     "revenueEstimate": 6460486563,
-    "revenueActual": null,
+    "revenueActual": 6463000000,
     "source": "finnhub"
   },
   {
@@ -824,9 +824,9 @@
     "date": "2026-12-18",
     "hour": "bmo",
     "epsEstimate": 2.283,
-    "epsActual": null,
+    "epsActual": 2.21,
     "revenueEstimate": 3304962672,
-    "revenueActual": null,
+    "revenueActual": 3287300000,
     "source": "finnhub"
   },
   {
@@ -844,9 +844,9 @@
     "date": "2026-12-18",
     "hour": "bmo",
     "epsEstimate": 0.3373,
-    "epsActual": null,
+    "epsActual": 0.22,
     "revenueEstimate": 651886532,
-    "revenueActual": null,
+    "revenueActual": 633100000,
     "source": "finnhub"
   },
   {
