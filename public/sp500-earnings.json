@@ -1,55 +1,55 @@
 {
- "generated": "2026-12-13T16:57:15.074403+00:00",
+ "generated": "2026-12-20T08:58:37.437480+00:00",
  "source": "FMP \u2014 median constituent TTM net income growth (aggregate published alongside)",
- "cohort": 485,
+ "cohort": 488,
  "constituents": 503,
- "chgQoQ": 3.87,
- "aggChgQoQ": 6.06,
+ "chgQoQ": 4.03,
+ "aggChgQoQ": 7.71,
  "series": [
   {
-   "asof": "2024-12-15",
-   "ttmNetIncome": 1907807804098,
+   "asof": "2024-12-22",
+   "ttmNetIncome": 1925610206098,
    "medianGrowthPct": null
   },
   {
-   "asof": "2025-03-16",
-   "ttmNetIncome": 2002496418699,
-   "medianGrowthPct": 2.5
+   "asof": "2025-03-23",
+   "ttmNetIncome": 2022905413699,
+   "medianGrowthPct": 2.42
   },
   {
-   "asof": "2025-06-15",
-   "ttmNetIncome": 2054810852999,
-   "medianGrowthPct": 1.23
+   "asof": "2025-06-22",
+   "ttmNetIncome": 2077598172999,
+   "medianGrowthPct": 1.33
   },
   {
-   "asof": "2025-09-14",
-   "ttmNetIncome": 2097351962000,
-   "medianGrowthPct": 1.99
+   "asof": "2025-09-21",
+   "ttmNetIncome": 2129382710000,
+   "medianGrowthPct": 2.01
   },
   {
-   "asof": "2025-12-14",
-   "ttmNetIncome": 2201189078000,
-   "medianGrowthPct": 2.95
+   "asof": "2025-12-21",
+   "ttmNetIncome": 2239988932000,
+   "medianGrowthPct": 2.97
   },
   {
-   "asof": "2026-03-15",
-   "ttmNetIncome": 2258309420000,
-   "medianGrowthPct": 1.48
+   "asof": "2026-03-22",
+   "ttmNetIncome": 2313845768000,
+   "medianGrowthPct": 1.76
   },
   {
-   "asof": "2026-06-14",
-   "ttmNetIncome": 2487445728999,
-   "medianGrowthPct": 3.42
+   "asof": "2026-06-21",
+   "ttmNetIncome": 2532900244999,
+   "medianGrowthPct": 3.44
   },
   {
-   "asof": "2026-09-13",
-   "ttmNetIncome": 2881368939999,
-   "medianGrowthPct": 3.89
+   "asof": "2026-09-20",
+   "ttmNetIncome": 2935662353999,
+   "medianGrowthPct": 3.96
   },
   {
-   "asof": "2026-12-13",
-   "ttmNetIncome": 3055928233999,
-   "medianGrowthPct": 3.87
+   "asof": "2026-12-20",
+   "ttmNetIncome": 3161882949999,
+   "medianGrowthPct": 4.03
   }
  ]
 }
