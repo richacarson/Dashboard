@@ -1008,7 +1008,7 @@ for (const m of BLEND_MIXES) {
   RISK_HIDE_BM[m.key] = ["QQQ", "DVY", "IUSG", "DIA"];
 }
 
-const BM_COLORS = { SPY: "#8FA3D9", QQQ: "#B08BD0", DIA: "#C98B6B", DVY: "#D9A441", IUSG: "#7FAE9B", FRZN: "#C9A84C" };
+const BM_COLORS = { SPY: "#8FA3D9", QQQ: "#B08BD0", DIA: "#C98B6B", DVY: "#D9A441", IUSG: "#7FAE9B", FRZN: "#DC2626" };
 // FRZN is not a traded benchmark: it is the frozen December 2024 Dividend book
 // (Dec 31, 2024 holdings held unchanged, dividends as cash), offered as a
 // selectable benchmark on the Dividend chart for Carson's login only. It is
@@ -13771,7 +13771,7 @@ Instructions:
               const portNorm = filtered.map(p => ({ date: p.date, val: ((p.value / baseVal) - 1) * 100, raw: p.value }));
 
               // Normalize benchmarks to % change from portfolio start (base 0)
-              const bmColors = { DVY: "#FF9800", SPY: "#6B8DE3", DIA: "#C76BDB", IUSG: "#4CAF50", QQQ: "#FF9800", FRZN: "#C9A84C" };
+              const bmColors = { DVY: "#FF9800", SPY: "#6B8DE3", DIA: "#C76BDB", IUSG: "#4CAF50", QQQ: "#FF9800", FRZN: "#DC2626" };
               const bmNorm = {};
               if (isIntraday) {
                 // Use intraday benchmark bars
