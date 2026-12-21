@@ -4,6 +4,7 @@ import RiskView from './components/RiskView'
 import FundamentalsView, { StockFundamentals } from './components/FundamentalsView'
 import { useDeskSession } from './lib/desk'
 import { useAuth } from './lib/auth'
+import { FROZEN_BOOK_SERIES, FROZEN_BOOK_ANNUAL } from './data/frozenBook'
 
 /* ═══════════════════════════════════════════════════════════════════
    PARADIEM COMMAND CENTER
@@ -1007,7 +1008,14 @@ for (const m of BLEND_MIXES) {
   RISK_HIDE_BM[m.key] = ["QQQ", "DVY", "IUSG", "DIA"];
 }
 
-const BM_COLORS = { SPY: "#8FA3D9", QQQ: "#B08BD0", DIA: "#C98B6B", DVY: "#D9A441", IUSG: "#7FAE9B" };
+const BM_COLORS = { SPY: "#8FA3D9", QQQ: "#B08BD0", DIA: "#C98B6B", DVY: "#D9A441", IUSG: "#7FAE9B", FRZN: "#C9A84C" };
+// FRZN is not a traded benchmark: it is the frozen December 2024 Dividend book
+// (Dec 31, 2024 holdings held unchanged, dividends as cash), offered as a
+// selectable benchmark on the Dividend chart for Carson's login only. It is
+// injected into the dividend sleeve's benchmark map at load time when — and
+// only when — the signed-in user is Carson; other logins never see the key.
+const BM_LABEL = { FRZN: "Dec 2024 Book (Unchanged)" };
+const bmLabel = (sym) => BM_LABEL[sym] || sym;
 
 /* ── Playbook historical data (shared by classic tab + terminal drawer) ── */
 const PB_BEAR_MARKETS = [
@@ -1894,6 +1902,7 @@ Instructions:
   const tabSwipeRef = useRef(null);
   const { isOwner: deskOwner } = useDeskSession();
   const { email: authEmail, signOut: authSignOut } = useAuth();
+  const isCarson = (authEmail || "").trim().toLowerCase() === "carson.rich@paradiem.org";
   const tabIds = ["home", "risk", ...(deskOwner ? ["desk"] : []), "performance", "metrics", "charts", "news", "briefs", "research", "playbook", "screener", "opportunities", "settings"];
   // Swipe between tabs on mobile
   const handleTabSwipeStart = (e) => {
@@ -2338,7 +2347,14 @@ Instructions:
   };
   const SLEEVE_BM_DEFAULTS = { dividend: { DVY: true, SPY: true, DIA: false }, growth: { IUSG: true, SPY: true, QQQ: false }, fci100: { QQQ: true, SPY: true, DIA: false }, fciValues: { QQQ: true, SPY: true, DIA: false },
     ...Object.fromEntries(BLEND_MIXES.map(m => [m.key, { SPY: true, DVY: false, IUSG: false }])) };
-  const [perfBmToggles, setPerfBmToggles] = useState(SLEEVE_BM_DEFAULTS.dividend);
+  // Benchmark toggle defaults per sleeve. Carson — and only Carson — also gets
+  // the FRZN (frozen Dec 2024 book) option on the Dividend sleeve, default off
+  // like DIA/QQQ: it appears in the selector, he turns it on when he wants it.
+  const bmDefaultsFor = (k) => {
+    const base = SLEEVE_BM_DEFAULTS[k] || SLEEVE_BM_DEFAULTS.dividend;
+    return (isCarson && k === "dividend") ? { ...base, FRZN: false } : base;
+  };
+  const [perfBmToggles, setPerfBmToggles] = useState(() => bmDefaultsFor("dividend"));
   const [liveValue, setLiveValue] = useState(null); // { value, stocks, cash } — live portfolio total from WebSocket
   const [intradayPortfolio, setIntradayPortfolio] = useState({}); // { "1D": [{date, value}] }
   const [intradayBenchmarks, setIntradayBenchmarks] = useState({}); // { "1D": { SPY: [{date, close}], ... }, "1W": ..., "1M": ... }
@@ -2651,7 +2667,7 @@ Instructions:
       for (const sym of syms) {
         const bs = bmSeriesFor(sym);
         const r = computeRisk(bs, capSeries, ppy);
-        if (r) rows.push(withSpyCap({ name: sym, color: BM_COLORS[sym] || C.t3, isCaptureBm: sym === capSym, ...r, corrSpy: corrSpyOf(bs) }, bs));
+        if (r) rows.push(withSpyCap({ name: bmLabel(sym), color: BM_COLORS[sym] || C.t3, isCaptureBm: sym === capSym, ...r, corrSpy: corrSpyOf(bs) }, bs));
       }
       return rows.length ? { ...per, from: ser[0].date, to: ser[ser.length - 1].date, n: ser.length, rows } : null;
     }).filter(Boolean);
@@ -4128,6 +4144,16 @@ Instructions:
         if (blend) newMap[m.key] = blend;
       }
 
+      // Carson only: register the frozen Dec 2024 book as a Dividend benchmark.
+      // Injected after the cross-sleeve backfill and the blend build, so the
+      // key exists on the dividend sleeve alone and nowhere else. For every
+      // other login the map is exactly what the builder published.
+      if (isCarson && newMap.dividend) {
+        newMap.dividend.benchmarks = { ...newMap.dividend.benchmarks, FRZN: FROZEN_BOOK_SERIES };
+        newMap.dividend.bmAnnualReturns = { ...newMap.dividend.bmAnnualReturns, FRZN: FROZEN_BOOK_ANNUAL };
+        newMap.dividend.bmAnnualReturnsTr = { ...newMap.dividend.bmAnnualReturnsTr, FRZN: FROZEN_BOOK_ANNUAL };
+      }
+
       setPerfDataMap(newMap);
       // Set perfData to the active sleeve
       const active = newMap[perfSleeve] || newMap.dividend || Object.values(newMap)[0] || null;
@@ -4142,7 +4168,7 @@ Instructions:
   useEffect(() => {
     if (perfDataMap[perfSleeve]) {
       setPerfData(perfDataMap[perfSleeve]);
-      setPerfBmToggles(SLEEVE_BM_DEFAULTS[perfSleeve] || SLEEVE_BM_DEFAULTS.dividend);
+      setPerfBmToggles(bmDefaultsFor(perfSleeve));
       setPerfHover(null);
     }
   }, [perfSleeve, perfDataMap]);
@@ -13745,7 +13771,7 @@ Instructions:
               const portNorm = filtered.map(p => ({ date: p.date, val: ((p.value / baseVal) - 1) * 100, raw: p.value }));
 
               // Normalize benchmarks to % change from portfolio start (base 0)
-              const bmColors = { DVY: "#FF9800", SPY: "#6B8DE3", DIA: "#C76BDB", IUSG: "#4CAF50", QQQ: "#FF9800" };
+              const bmColors = { DVY: "#FF9800", SPY: "#6B8DE3", DIA: "#C76BDB", IUSG: "#4CAF50", QQQ: "#FF9800", FRZN: "#C9A84C" };
               const bmNorm = {};
               if (isIntraday) {
                 // Use intraday benchmark bars
@@ -14007,7 +14033,7 @@ Instructions:
                           border: `1px solid ${perfBmToggles[sym] ? color + "66" : C.border}`,
                           background: perfBmToggles[sym] ? color + "18" : "transparent",
                           color: perfBmToggles[sym] ? color : C.t4, cursor: "pointer", fontFamily: "inherit",
-                        }}>{sym}</button>
+                        }}>{bmLabel(sym)}</button>
                       ))}
                     </div>
                   </div>
@@ -14203,7 +14229,7 @@ Instructions:
                             const sp = hp.val - pt.val;
                             return (
                               <span key={sym} style={{ fontSize: 11, fontWeight: 700, color: bmColors[sym] }}>
-                                {sym} <span style={{ color: C.t2 }}>{pt.val >= 0 ? "+" : ""}{pt.val.toFixed(2)}%</span>
+                                {bmLabel(sym)} <span style={{ color: C.t2 }}>{pt.val >= 0 ? "+" : ""}{pt.val.toFixed(2)}%</span>
                                 <span style={{ color: sp >= 0 ? C.up : C.dn, background: sp >= 0 ? C.upSoft : C.dnSoft, marginLeft: 6,
                                   padding: "1px 6px", borderRadius: 5, fontWeight: 800 }}>{sp >= 0 ? "+" : ""}{sp.toFixed(2)}</span>
                               </span>
@@ -14318,7 +14344,7 @@ Instructions:
                     {Object.entries(bmColors).filter(([sym]) => sym in perfBmToggles).map(([sym, color]) => perfBmToggles[sym] && (
                       <div key={sym} style={{ display: "flex", alignItems: "center", gap: 8 }}>
                         <div style={{ width: 20, height: 3, borderRadius: 2, background: color }} />
-                        <span style={{ fontSize: 12, fontWeight: 600, color: C.t3 }}>{{ IWS: "iShares Mid-Cap Value", DVY: "iShares Dividend", SPY: "S&P 500", DIA: "Dow Jones", IUSG: "iShares Core Growth", QQQ: "Nasdaq 100" }[sym]}</span>
+                        <span style={{ fontSize: 12, fontWeight: 600, color: C.t3 }}>{{ IWS: "iShares Mid-Cap Value", DVY: "iShares Dividend", SPY: "S&P 500", DIA: "Dow Jones", IUSG: "iShares Core Growth", QQQ: "Nasdaq 100", FRZN: "Dec 2024 Book (Unchanged) — Dec 2024 holdings held untouched, dividends as cash" }[sym]}</span>
                       </div>
                     ))}
                   </div>
@@ -14495,7 +14521,7 @@ Instructions:
                                 </tr>
                                 {activeBms.map(sym => (
                                   <tr key={sym} style={{ borderBottom: `1px solid ${C.border}` }}>
-                                    <td style={{ padding: "10px 14px", fontWeight: 600, color: bmColors[sym], fontSize: 12 }}>{sym}</td>
+                                    <td style={{ padding: "10px 14px", fontWeight: 600, color: bmColors[sym], fontSize: 12 }}>{bmLabel(sym)}</td>
                                     {trailingPeriods.map(p => {
                                       const v = getBmReturn(sym, p);
                                       const isActive = p.rangeKey === perfRange;
@@ -14540,7 +14566,7 @@ Instructions:
                                       </tr>
                                       {activeBms.map(sym => (
                                         <tr key={sym} style={{ borderBottom: `1px solid ${C.border}` }}>
-                                          <td style={{ padding: "10px 14px", fontWeight: 600, color: bmColors[sym], fontSize: 12, position: "sticky", left: 0, background: C.card, zIndex: 1 }}>{sym}</td>
+                                          <td style={{ padding: "10px 14px", fontWeight: 600, color: bmColors[sym], fontSize: 12, position: "sticky", left: 0, background: C.card, zIndex: 1 }}>{bmLabel(sym)}</td>
                                           {years.map(yr => {
                                             const v = (bmAnnReturns[sym] || {})[yr];
                                             return <td key={yr} style={{ padding: "10px 10px", textAlign: "right", fontWeight: 600, color: pctColor(v) }}>{v != null ? v.toFixed(1) : "—"}</td>;
