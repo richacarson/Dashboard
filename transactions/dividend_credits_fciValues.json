@@ -1273,5 +1273,20 @@
     "ticker": "AVGO",
     "ex_date": "2026-12-21",
     "dps": 0.72
+  },
+  {
+    "ticker": "APH",
+    "ex_date": "2026-12-22",
+    "dps": 0.15
+  },
+  {
+    "ticker": "VST",
+    "ex_date": "2026-12-22",
+    "dps": 0.231
+  },
+  {
+    "ticker": "EMBJ",
+    "ex_date": "2026-12-23",
+    "dps": 0.026
   }
 ]
