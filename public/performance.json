@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T17:52:36Z",
+  "generated_at": "2026-12-28T08:23:52Z",
   "stewardship_start": "2025-01-15",
   "stewardship_note": "Carson began making investment decisions 2025-01-15. Returns here are HIS stewardship record, not the strategy's full inception (which the Performance tab shows separately).",
   "sleeves": {
@@ -9,7 +9,7 @@
       "data_start": "2011-10-02",
       "current_value": 673827.87,
       "returns": {
-        "week": 1.66,
+        "week": 0.98,
         "mtd": 1.41,
         "qtd": 6.19,
         "ytd": 21.61,
@@ -19,14 +19,14 @@
       "benchmarks": {
         "DVY": {
           "returns": {
-            "week": 2.58,
+            "week": 2.28,
             "mtd": -2.87,
             "qtd": 2.0,
             "ytd": 11.83,
             "since_stewardship": 24.69
           },
           "active_return": {
-            "week": -0.92,
+            "week": -1.3,
             "mtd": 4.28,
             "qtd": 4.19,
             "ytd": 9.78,
@@ -35,14 +35,14 @@
         },
         "SPY": {
           "returns": {
-            "week": 1.77,
+            "week": 1.2,
             "mtd": 0.49,
             "qtd": -2.79,
             "ytd": 9.55,
             "since_stewardship": 27.74
           },
           "active_return": {
-            "week": -0.11,
+            "week": -0.22,
             "mtd": 0.92,
             "qtd": 8.98,
             "ytd": 12.06,
@@ -54,12 +54,12 @@
         "DVY": {
           "max_drawdown": -17.15,
           "current_drawdown": -0.69,
-          "annualized_volatility": 16.43,
-          "annualized_return": 19.8,
+          "annualized_volatility": 16.41,
+          "annualized_return": 19.76,
           "sharpe": 0.94,
-          "sortino": 1.37,
+          "sortino": 1.36,
           "information_ratio": 0.83,
-          "tracking_error": 9.29,
+          "tracking_error": 9.28,
           "beta": 0.95,
           "correlation": 0.83,
           "up_capture": 85.13,
@@ -73,12 +73,12 @@
         "SPY": {
           "max_drawdown": -17.15,
           "current_drawdown": -0.69,
-          "annualized_volatility": 16.43,
-          "annualized_return": 19.8,
+          "annualized_volatility": 16.41,
+          "annualized_return": 19.76,
           "sharpe": 0.94,
-          "sortino": 1.37,
+          "sortino": 1.36,
           "information_ratio": 0.61,
-          "tracking_error": 10.38,
+          "tracking_error": 10.37,
           "beta": 0.76,
           "correlation": 0.82,
           "up_capture": 55.66,
@@ -182,7 +182,7 @@
       "data_start": "2025-07-28",
       "current_value": 113705.96,
       "returns": {
-        "week": 0.15,
+        "week": -0.23,
         "mtd": -0.54,
         "qtd": -15.41,
         "ytd": 1.73,
@@ -192,14 +192,14 @@
       "benchmarks": {
         "IUSG": {
           "returns": {
-            "week": 1.47,
+            "week": 0.68,
             "mtd": 0.96,
             "qtd": -8.05,
             "ytd": 6.58,
             "since_stewardship": 15.18
           },
           "active_return": {
-            "week": -1.32,
+            "week": -0.91,
             "mtd": -1.5,
             "qtd": -7.36,
             "ytd": -4.85,
@@ -208,14 +208,14 @@
         },
         "SPY": {
           "returns": {
-            "week": 1.77,
+            "week": 1.2,
             "mtd": 0.49,
             "qtd": -2.79,
             "ytd": 9.55,
             "since_stewardship": 18.18
           },
           "active_return": {
-            "week": -1.62,
+            "week": -1.43,
             "mtd": -1.03,
             "qtd": -12.62,
             "ytd": -7.82,
