@@ -672,7 +672,7 @@
   {
     "symbol": "PENG",
     "date": "2027-01-05",
-    "hour": "",
+    "hour": "amc",
     "epsEstimate": 1.0651,
     "epsActual": null,
     "revenueEstimate": 583189722,
