@@ -752,7 +752,7 @@
   {
     "symbol": "AIR",
     "date": "2027-01-06",
-    "hour": "",
+    "hour": "amc",
     "epsEstimate": 1.3794,
     "epsActual": null,
     "revenueEstimate": 903606892,
@@ -762,7 +762,7 @@
   {
     "symbol": "APOG",
     "date": "2027-01-06",
-    "hour": "",
+    "hour": "bmo",
     "epsEstimate": 0.8228,
     "epsActual": null,
     "revenueEstimate": 378731610,
@@ -802,7 +802,7 @@
   {
     "symbol": "CALM",
     "date": "2027-01-06",
-    "hour": "",
+    "hour": "bmo",
     "epsEstimate": -0.969,
     "epsActual": null,
     "revenueEstimate": 587036775,
@@ -912,7 +912,7 @@
   {
     "symbol": "PSMT",
     "date": "2027-01-06",
-    "hour": "",
+    "hour": "amc",
     "epsEstimate": 1.4647,
     "epsActual": null,
     "revenueEstimate": 1585945980,
@@ -982,7 +982,7 @@
   {
     "symbol": "WS",
     "date": "2027-01-06",
-    "hour": "",
+    "hour": "amc",
     "epsEstimate": 1.0197,
     "epsActual": null,
     "revenueEstimate": 3030414500,
