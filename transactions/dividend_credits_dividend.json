@@ -498,5 +498,20 @@
     "ticker": "AVGO",
     "ex_date": "2026-12-21",
     "dps": 0.72
+  },
+  {
+    "ticker": "NTR",
+    "ex_date": "2026-12-31",
+    "dps": 0.55
+  },
+  {
+    "ticker": "STLD",
+    "ex_date": "2026-12-31",
+    "dps": 0.53
+  },
+  {
+    "ticker": "SYK",
+    "ex_date": "2026-12-31",
+    "dps": 0.92
   }
 ]
