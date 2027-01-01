@@ -1032,7 +1032,7 @@
   {
     "symbol": "HELE",
     "date": "2027-01-07",
-    "hour": "",
+    "hour": "bmo",
     "epsEstimate": 2.295,
     "epsActual": null,
     "revenueEstimate": 511039890,
@@ -1052,7 +1052,7 @@
   {
     "symbol": "LW",
     "date": "2027-01-07",
-    "hour": "",
+    "hour": "bmo",
     "epsEstimate": 0.8926,
     "epsActual": null,
     "revenueEstimate": 1693566262,
@@ -1072,7 +1072,7 @@
   {
     "symbol": "SMPL",
     "date": "2027-01-07",
-    "hour": "",
+    "hour": "bmo",
     "epsEstimate": 0.2863,
     "epsActual": null,
     "revenueEstimate": 276215918,
