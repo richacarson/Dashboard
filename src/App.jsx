@@ -56,20 +56,21 @@ const REBALANCE_ANCHORS = {
 // serve both and the conflation went unnoticed. Q4 opened with no rebalance, so
 // they are three months apart — sharing a map would have left QTD reading from
 // July. Names absent here fall back to the rebalance anchor.
-const QTR_START_DATE = "2026-09-30";
+const QTR_START_DATE = "2026-12-31";
 const QTR_START_PRICES = {
+  // Quarter-start closes (12/31/26) — rolled by scripts/roll-quarter-anchors.py.
+  // QTD% only. Weight drift and "Since Rebalance" read REBALANCE_ANCHORS,
+  // which belongs to the last actual rebalance and is not touched here.
   // Dividend sleeve
-  ABT:98.83, ADI:396.71, ATO:156.44, ADP:258.06, CAT:810.79, CHD:94.22, CL:85.32, DGX:233.07, FAST:49.53, GD:331.83,
-  GPC:125.74, LRCX:328.51, LMT:509.25, NEE:75.74, NTR:70.25, ORI:37.31, PCAR:109.81, QCOM:184.04, SSNC:77.07, STLD:221.61,
-  SYK:275.39, TEL:211.08, SPGI:394.47, CEG:254.02, NWG:18.15,
+  AVGO:386.85, SSNC:80.92, ADP:317.76, SPGI:466.76, CEG:267.2, TEL:211.1, WM:240.21, SYK:289.61, QCOM:158.28, LMT:628.87,
+  CL:94.06, GD:380.81, ORI:38.55, ABT:110.01, NWG:15.09, LRCX:172.29, ADI:350.52, CAT:567.74, YOU:55.13, GPC:116.59,
+  STLD:222.26, NTR:65.9, FAST:50.83, DGX:273.58, ATO:163.6,
   // Growth sleeve
-  AMD:611.76, AEM:183.27, ATAT:32.62, CVX:204.21, CNX:31.17, CRDO:194.79, FCX:70.0, FTNT:178.76, HRMY:39.26,
-  HUT:86.1, HOOD:112.5, KEYS:364.04, MARA:11.33, MRVL:264.21, NVDA:228.38, NXPI:237.53, OKE:85.27, SYF:70.97, TSM:456.19,
-  TOL:134.75, VST:138.35, NOW:134.01, SOFI:15.72, YMM:8.27, PGY:17.32,
-  // Added in the 10/13/26 rebalance: no 9/30 position, so QTD reads from the fill.
-  AVGO:357.8284, WM:212.4195, YOU:43.6675, VRT:237.2899, GNRC:212.8396,
+  NOW:81.63, NVDA:134.85, FCX:56.3, VST:138.68, HOOD:69.96, AEM:165.78, CRDO:87.68, SOFI:12.65, MRVL:155.54, TSM:339.09,
+  KEYS:295.01, NXPI:261.78, HRMY:38.45, ATAT:36.62, GNRC:235.59, VRT:176.13, YMM:8.65, AMD:466.37, FTNT:213.67, HUT:51.89,
+  CVX:215.87, CNX:33.83, OKE:92.98, PGY:13.81, SYF:61.75,
   // Digital sleeve
-  IBIT:47.34, ETHA:20.12,
+  IBIT:27.86, ETHA:35.85,
 };
 const loadAnchorPrices = () => ({ date: REBALANCE_DATE, prices: REBALANCE_ANCHORS });
 const saveAnchorPrices = () => {}; // No-op — anchors are hardcoded
